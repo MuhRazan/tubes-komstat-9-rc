@@ -1,0 +1,620 @@
+---
+title: "Gempa Bengkulu: dari Data Mentah ke Zona Sumber Gempa"
+subtitle: "Tugas Besar Komputasi Statistik — Visualisasi Data"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    toc_depth: 2
+    code_folding: show
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = TRUE, message = FALSE, warning = FALSE,
+  fig.width = 7, fig.height = 4.6, dpi = 200, fig.retina = 1, out.width = "100%",
+  fig.path = "plots/", fig.align = "center"
+)
+
+library(ggplot2)
+
+set.seed(2026)
+
+theme_set(
+  theme_minimal(base_size = 14) +
+    theme(
+      plot.title    = element_text(face = "bold", size = 16),
+      plot.subtitle = element_text(colour = "grey30", size = 12),
+      plot.caption  = element_text(colour = "grey40", size = 10, hjust = 0),
+      panel.grid.minor = element_blank(),
+      legend.position = "right"
+    )
+)
+
+# Palet aman untuk buta warna (Okabe-Ito) untuk klaster
+pal_klaster <- c("#0072B2", "#E69F00", "#009E73", "#CC79A7",
+                 "#D55E00", "#56B4E9", "#F0E442", "#999999")
+
+# Label bahasa sehari-hari untuk kolom data
+label_kolom <- c(
+  depth           = "depth — kedalaman",
+  mag             = "mag — magnitudo",
+  nst             = "nst — jumlah stasiun pencatat",
+  gap             = "gap — celah sudut antar stasiun",
+  dmin            = "dmin — jarak ke stasiun terdekat",
+  rms             = "rms — galat waktu rambat",
+  horizontalError = "horizontalError — galat posisi",
+  depthError      = "depthError — galat kedalaman",
+  magError        = "magError — galat magnitudo",
+  magNst          = "magNst — stasiun untuk magnitudo"
+)
+```
+
+# 1. Data mentah dan kualitasnya
+
+Data berasal dari katalog USGS (dibaca langsung dari Google Drive): semua gempa yang terekam di sekitar
+Sumatera bagian selatan pada 2016–2025, **sebelum** disaring wilayah.
+
+```{r baca-mentah}
+url_data <- "https://drive.google.com/uc?export=download&id=1hyWMfeEbC0MHHkInBdLZCmy0vZMI693z"
+mentah <- read.csv(url_data, stringsAsFactors = FALSE, fileEncoding = "UTF-8")
+mentah <- mentah[!is.na(mentah$latitude) & !is.na(mentah$longitude), ]
+
+mentah$waktu <- as.POSIXct(mentah$time, format = "%Y-%m-%dT%H:%M:%OSZ", tz = "UTC")
+mentah$tahun <- as.integer(format(mentah$waktu, "%Y"))
+mentah$bulan <- as.integer(format(mentah$waktu, "%m"))
+
+cat(sprintf("Jumlah baris data mentah: %d\n", nrow(mentah)))
+cat(sprintf("Rentang waktu: %s sampai %s\n",
+            format(min(mentah$waktu), "%Y-%m-%d"),
+            format(max(mentah$waktu), "%Y-%m-%d")))
+```
+
+## 1.1 Berapa banyak data yang kosong?
+
+Sebelum dianalisis, kita perlu tahu kolom mana yang bolong. Kolom kosong bukan
+berarti data itu salah, hanya saja tidak semua gempa punya informasi lengkap.
+
+```{r kosong}
+kolom_dicek <- names(label_kolom)
+
+df_kosong <- data.frame(
+  kolom  = unname(label_kolom[kolom_dicek]),
+  jumlah = sapply(mentah[kolom_dicek], function(x) sum(is.na(x))),
+  row.names = NULL
+)
+df_kosong$persen <- sprintf("%.1f%%", 100 * df_kosong$jumlah / nrow(mentah))
+
+knitr::kable(
+  df_kosong,
+  col.names = c("Kolom", "Jumlah kosong", "Persen"),
+  caption = sprintf("Jumlah nilai kosong per kolom dari %d data mentah", nrow(mentah))
+)
+```
+
+**Cara membaca:** batang panjang di `nst` berarti banyak gempa di katalog tidak
+mencantumkan berapa stasiun yang mencatatnya. Kolom `mag` dan `depth` hampir
+tidak pernah kosong, jadi dua kolom itulah yang paling aman dipakai untuk
+analisis. Nilai kosong tidak kita isi, karena mengisi tebakan justru menambah
+kesalahan.
+
+# 2. Wilayah studi: batas Provinsi Bengkulu
+
+Kali ini batas wilayah tidak lagi digambar manual. Kita memakai **batas
+administratif resmi** Provinsi Bengkulu dari data Natural Earth, lalu menambah
+**perairan sampai 150 km dari garis pantai**, karena sebagian besar gempa
+Bengkulu terjadi di laut. Daratan provinsi tetangga (Sumatera Barat, Jambi,
+Sumatera Selatan, Lampung) dikeluarkan supaya gempa di sana tidak ikut terhitung.
+
+```{r wilayah}
+library(sf)
+
+# Ambil batas provinsi Indonesia (Natural Earth, skala 1:10 juta; cadangan 1:50 juta)
+provinsi <- tryCatch(
+  {
+    p <- rnaturalearth::ne_download(scale = 10, type = "admin_1_states_provinces",
+                                    category = "cultural", returnclass = "sf")
+    p[p$admin == "Indonesia", ]
+  },
+  error = function(e) {
+    message("Skala 10 gagal, memakai 50: ", conditionMessage(e))
+    rnaturalearth::ne_states(country = "Indonesia", returnclass = "sf")
+  }
+)
+
+bengkulu <- provinsi[grepl("^bengkulu$", provinsi$name, ignore.case = TRUE), ]
+stopifnot(nrow(bengkulu) == 1)
+
+tetangga <- provinsi[grepl("sumatera barat|jambi|sumatera selatan|lampung",
+                           provinsi$name, ignore.case = TRUE), ]
+stopifnot(nrow(tetangga) >= 1)
+
+# Buffer dikerjakan di proyeksi UTM 47S supaya jarak 150 km benar-benar 150 km
+crs_utm <- 32747
+bengkulu_utm <- st_transform(bengkulu, crs_utm)
+tetangga_utm <- st_transform(tetangga, crs_utm)
+
+perairan_utm <- st_difference(
+  st_buffer(st_union(bengkulu_utm), dist = 150000),
+  st_union(tetangga_utm)
+)
+wilayah <- st_transform(st_union(bengkulu_utm, perairan_utm), 4326)
+wilayah_sf <- st_as_sf(wilayah)
+
+# Titik gempa sebagai objek spasial
+titik_mentah <- st_as_sf(mentah, coords = c("longitude", "latitude"), crs = 4326)
+di_dalam <- lengths(st_intersects(titik_mentah, wilayah)) > 0
+
+mentah$status <- ifelse(di_dalam,
+                        "Di dalam wilayah studi",
+                        "Di luar wilayah (dibuang)")
+
+hasil <- mentah[di_dalam, ]
+cat(sprintf("Data mentah: %d gempa\n", nrow(mentah)))
+cat(sprintf("Di dalam wilayah studi: %d gempa (%.1f%%)\n",
+            nrow(hasil), 100 * nrow(hasil) / nrow(mentah)))
+cat(sprintf("Dibuang: %d gempa\n", nrow(mentah) - nrow(hasil)))
+```
+
+## 2.1 Apa yang dibuang filter?
+
+```{r peta-mentah, fig.width = 6.4, fig.height = 5.4}
+batas_peta <- st_bbox(wilayah)
+
+ggplot() +
+  geom_sf(data = provinsi, fill = "grey96", colour = "grey78", linewidth = 0.25) +
+  geom_point(data = mentah,
+             aes(x = longitude, y = latitude, colour = status),
+             size = 1.6, alpha = 0.75) +
+  geom_sf(data = wilayah_sf, fill = NA, colour = "#B2182B",
+          linewidth = 0.8, linetype = "22") +
+  scale_x_continuous(breaks = c(101, 102, 103, 104)) +
+  scale_y_continuous(breaks = c(-2, -3, -4, -5)) +
+  coord_sf(xlim = range(mentah$longitude) + c(-0.25, 0.25),
+           ylim = range(mentah$latitude) + c(-0.25, 0.25)) +
+  scale_colour_manual(
+    values = c("Di dalam wilayah studi" = "#2166AC",
+               "Di luar wilayah (dibuang)" = "#BDBDBD"),
+    name = NULL
+  ) +
+  labs(
+    title = "Filter membuang gempa di luar wilayah",
+    subtitle = "Garis merah: batas Bengkulu + perairan 150 km",
+    x = "Bujur (Longitude)", y = "Lintang (Latitude)",
+    caption = "Sumber: katalog USGS 2016–2025, batas wilayah Natural Earth"
+  ) +
+  theme(legend.position = "bottom")
+```
+
+**Cara membaca:** titik biru adalah gempa yang masuk hitungan kita, titik abu-abu
+adalah gempa yang dibuang karena terjadi di provinsi lain atau terlalu jauh dari
+Bengkulu. Sebagian besar titik abu-abu ada di daratan Jambi dan Sumatera Selatan.
+
+# 3. Seberapa kuat gempa yang kita analisis?
+
+```{r magnitudo}
+rata_mag   <- mean(hasil$mag)
+median_mag <- median(hasil$mag)
+mag_maks   <- max(hasil$mag)
+
+rentang_mag <- cut(hasil$mag,
+                   breaks = c(4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0),
+                   right = FALSE,
+                   labels = c("4,0–4,4", "4,5–4,9", "5,0–5,4",
+                              "5,5–5,9", "6,0–6,4", "6,5–6,9"))
+tabel_mag <- as.data.frame(table(rentang = rentang_mag))
+tabel_mag$persen <- 100 * tabel_mag$Freq / sum(tabel_mag$Freq)
+
+ggplot(tabel_mag, aes(x = rentang, y = Freq)) +
+  geom_col(fill = "#4C78A8", width = 0.7) +
+  geom_text(aes(label = sprintf("%d\n(%.0f%%)", Freq, persen)),
+            vjust = -0.25, size = 3.4, colour = "grey25", lineheight = 0.9) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.18))) +
+  labs(
+    title = "Makin kuat gempa, makin jarang terjadi",
+    subtitle = sprintf("%d gempa Bengkulu, 2016–2025 · terbesar %.1f",
+                       nrow(hasil), mag_maks),
+    x = "Kekuatan gempa (magnitudo)", y = "Jumlah gempa",
+    caption = "Angka di atas batang: jumlah gempa dan persen dari total."
+  )
+
+knitr::kable(
+  data.frame(ukuran = c("Rata-rata", "Median", "Terbesar"),
+             nilai = sprintf("%.2f", c(rata_mag, median_mag, mag_maks))),
+  col.names = c("Ukuran", "Magnitudo"),
+  caption = "Ringkasan magnitudo gempa di wilayah studi",
+  row.names = FALSE
+)
+```
+
+**Cara membaca:** batang paling kiri paling tinggi. Artinya hampir separuh gempa
+hanya berkekuatan 4,0–4,4. Makin ke kanan, batang makin pendek. Gempa di atas
+magnitudo 6 cuma 3 dari 332, dan yang terbesar 6,9. Jadi gempa kuat memang ada,
+tapi jarang.
+
+# 4. Kapan gempa terjadi?
+
+## 4.1 Jumlah gempa per tahun
+
+```{r per-tahun}
+tahunan <- as.data.frame(table(tahun = hasil$tahun))
+tahunan$tahun <- as.integer(as.character(tahunan$tahun))
+tahun_tersibuk <- tahunan$tahun[which.max(tahunan$Freq)]
+puncak <- max(tahunan$Freq)
+
+ggplot(tahunan, aes(x = tahun, y = Freq,
+                    fill = tahun == tahun_tersibuk)) +
+  geom_col(width = 0.72) +
+  geom_text(aes(label = Freq), vjust = -0.6, size = 4, colour = "grey20") +
+  scale_fill_manual(values = c("FALSE" = "#92B4D4", "TRUE" = "#D55E00"),
+                    guide = "none") +
+  scale_x_continuous(breaks = tahunan$tahun) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
+  labs(
+    title = sprintf("Tahun %d paling sibuk dengan %d gempa", tahun_tersibuk, puncak),
+    subtitle = "Jumlah gempa per tahun di wilayah studi",
+    x = "Tahun", y = "Jumlah gempa",
+    caption = "Warna oranye menandai tahun dengan gempa terbanyak."
+  )
+```
+
+**Cara membaca:** bandingkan tinggi batang antar tahun. Tahun oranye adalah tahun
+paling ramai. Naik-turunnya jumlah gempa per tahun tidak otomatis berarti
+bahaya meningkat, karena bisa dipengaruhi aktivitas gunung api, gempa susulan,
+atau sekadar perubahan cara katalog mencatat.
+
+## 4.2 Bulan dan tahun sekaligus
+
+```{r heatmap, fig.height = 4.8}
+grid_lengkap <- expand.grid(tahun = sort(unique(hasil$tahun)), bulan = 1:12)
+hitung <- aggregate(list(jumlah = hasil$id), by = list(tahun = hasil$tahun,
+                                                       bulan = hasil$bulan),
+                    FUN = length)
+peta_panas <- merge(grid_lengkap, hitung, all.x = TRUE)
+peta_panas$jumlah[is.na(peta_panas$jumlah)] <- 0
+peta_panas$nama_bulan <- factor(
+  c("Jan", "Feb", "Mar", "Apr", "Mei", "Jun",
+    "Jul", "Agu", "Sep", "Okt", "Nov", "Des")[peta_panas$bulan],
+  levels = c("Jan", "Feb", "Mar", "Apr", "Mei", "Jun",
+             "Jul", "Agu", "Sep", "Okt", "Nov", "Des")
+)
+
+ggplot(peta_panas, aes(x = nama_bulan, y = factor(tahun), fill = jumlah)) +
+  geom_tile(colour = "white", linewidth = 0.6) +
+  geom_text(aes(label = ifelse(jumlah > 0, jumlah, "")),
+            size = 3.6,
+            colour = ifelse(peta_panas$jumlah > max(peta_panas$jumlah) * 0.6,
+                            "white", "grey20")) +
+  scale_fill_gradientn(
+    colours = c("#F2F2F2", "#C6DBEF", "#6BAED6", "#2171B5", "#08306B"),
+    name = "Jumlah\ngempa"
+  ) +
+  labs(
+    title = "Gempa tersebar merata; hanya Agustus 2020 menonjol",
+    subtitle = "Jumlah gempa per bulan dan tahun; kotak makin gelap = makin banyak",
+    x = NULL, y = "Tahun",
+    caption = "Kotak kosong berarti tidak ada gempa tercatat pada bulan itu."
+  )
+```
+
+**Cara membaca:** tiap kotak adalah satu bulan pada satu tahun. Kotak gelap
+berarti bulan itu ramai. Kalau ada pola musiman, kita akan melihat satu kolom
+bulan yang konsisten gelap dari tahun ke tahun. Itu tidak terlihat di sini.
+Satu-satunya yang menonjol adalah Agustus 2020, yang bertepatan dengan
+rangkaian gempa besar 18–19 Agustus 2020 beserta gempa susulannya.
+
+# 5. Klaster zona: di mana gempa mengelompok?
+
+Gempa tidak tersebar rata. Kita pakai **k-means** pada koordinat bujur–lintang untuk mencari kelompok lokasi yang berdekatan. Karena wilayah kita dekat khatulistiwa, satu derajat bujur dan satu derajat lintang panjangnya hampir sama (sekitar 110 km), jadi koordinat bisa dipakai langsung tanpa pembobotan.
+
+Jumlah zona tidak ditentukan asal-asalan. Kita coba 2 sampai 8 zona, lalu pakai tiga syarat sederhana: **minimal 3 zona** (dua zona hanya membelah barat laut dan tenggara, terlalu kasar), **tiap zona berisi minimal 10% data** (supaya tidak ada zona yang isinya cuma segelintir gempa), dan di antara yang lolos dipilih nilai *silhouette* tertinggi (batas antar-zona paling jelas). Tabel di bawah membandingkan semua pilihan jumlah zona.
+
+```{r klaster-zona}
+koord <- as.matrix(hasil[, c("longitude", "latitude")])
+
+# Silhouette dihitung manual supaya tidak perlu paket tambahan
+silhouette_rata <- function(x, klaster) {
+  d <- as.matrix(dist(x))
+  n <- nrow(d)
+  s <- numeric(n)
+  for (i in seq_len(n)) {
+    sama <- which(klaster == klaster[i] & seq_len(n) != i)
+    if (length(sama) < 1) { s[i] <- 0; next }
+    a <- mean(d[i, sama])
+    lain <- setdiff(unique(klaster), klaster[i])
+    b <- min(sapply(lain, function(g) mean(d[i, klaster == g])))
+    s[i] <- (b - a) / max(a, b)
+  }
+  mean(s)
+}
+
+pilih_k <- 2:8
+nilai_k <- do.call(rbind, lapply(pilih_k, function(k) {
+  km <- kmeans(koord, centers = k, nstart = 25, iter.max = 200)
+  data.frame(k = k,
+             wss = km$tot.withinss,
+             sil = silhouette_rata(koord, km$cluster),
+             isi_terkecil = min(table(km$cluster)))
+}))
+
+isi_min <- ceiling(0.10 * nrow(hasil))
+layak <- subset(nilai_k, k >= 3 & isi_terkecil >= isi_min)
+k_zona <- if (nrow(layak) > 0) layak$k[which.max(layak$sil)] else
+  nilai_k$k[which.max(nilai_k$sil)]
+
+tabel_k <- nilai_k
+tabel_k$terpilih <- ifelse(tabel_k$k == k_zona, "Ya", "")
+
+knitr::kable(
+  tabel_k,
+  digits = c(0, 1, 3, 0, 0),
+  col.names = c("Jumlah zona", "Kerapatan dalam zona (wss)",
+                "Silhouette", "Isi zona terkecil", "Terpilih"),
+  caption = sprintf("Perbandingan jumlah zona; terpilih: %d zona", k_zona),
+  row.names = FALSE
+)
+```
+
+```{r zona-final}
+km_zona <- kmeans(koord, centers = k_zona, nstart = 50, iter.max = 300)
+hasil$klaster_zona <- km_zona$cluster
+
+pusat <- as.data.frame(km_zona$centers)
+names(pusat) <- c("longitude", "latitude")
+pusat$klaster <- seq_len(k_zona)
+
+# Beri nama zona: kota terdekat kalau dekat pantai, arah mata angin kalau di laut
+kota <- data.frame(
+  nama = c("Bengkulu", "Curup", "Manna", "Pagar Alam",
+           "Lubuklinggau", "Mukomuko"),
+  longitude = c(102.27, 102.52, 102.86, 103.26, 102.86, 101.12),
+  latitude  = c(-3.80, -3.47, -4.45, -4.02, -3.30, -2.57)
+)
+
+jarak_km <- function(lon1, lat1, lon2, lat2) {
+  a <- sin((lat2 - lat1) * pi / 360)^2 +
+    cos(lat1 * pi / 180) * cos(lat2 * pi / 180) *
+    sin((lon2 - lon1) * pi / 360)^2
+  2 * 6371 * asin(pmin(1, sqrt(a)))
+}
+
+arah_mata_angin <- function(dlon, dlat) {
+  sudut <- (atan2(dlon, dlat) * 180 / pi + 360) %% 360
+  c("utara", "timur laut", "timur", "tenggara",
+    "selatan", "barat daya", "barat", "barat laut")[
+      floor((sudut + 22.5) / 45) %% 8 + 1]
+}
+
+pusat$jarak_kota <- apply(pusat[, c("longitude", "latitude")], 1, function(r) {
+  min(jarak_km(as.numeric(r["longitude"]), as.numeric(r["latitude"]),
+               kota$longitude, kota$latitude))
+})
+pusat$kota_terdekat <- apply(pusat[, c("longitude", "latitude")], 1, function(r) {
+  d <- jarak_km(as.numeric(r["longitude"]), as.numeric(r["latitude"]),
+                kota$longitude, kota$latitude)
+  kota$nama[which.min(d)]
+})
+pusat$arah <- mapply(function(lo, la)
+  arah_mata_angin(lo - 102.27, la - (-3.80)),
+  pusat$longitude, pusat$latitude)
+
+# Huruf zona diurutkan dari barat ke timur supaya mudah dibaca di peta
+pusat$huruf <- LETTERS[rank(pusat$longitude, ties.method = "first")]
+pusat$tempat <- ifelse(pusat$jarak_kota <= 60,
+                       paste0("dekat ", pusat$kota_terdekat),
+                       paste0("lepas pantai ", pusat$arah))
+pusat$label <- sprintf("Zona %s \u00b7 %s", pusat$huruf, pusat$tempat)
+
+level_zona <- pusat$label[order(pusat$huruf)]
+hasil$zona <- factor(pusat$label[match(hasil$klaster_zona, pusat$klaster)],
+                     levels = level_zona)
+
+cangkang_zona <- do.call(rbind, lapply(split(hasil, hasil$zona), function(g) {
+  idx <- chull(g$longitude, g$latitude)
+  data.frame(zona = g$zona[1], longitude = g$longitude[idx],
+             latitude = g$latitude[idx])
+}))
+cangkang_zona$zona <- factor(cangkang_zona$zona, levels = level_zona)
+
+ringkasan_zona <- aggregate(
+  cbind(magnitudo = hasil$mag, kedalaman = hasil$depth),
+  by = list(zona = hasil$zona), FUN = mean
+)
+ringkasan_zona$jumlah <- as.integer(table(hasil$zona)[as.character(ringkasan_zona$zona)])
+ringkasan_zona$magnitudo_maks <- as.numeric(
+  tapply(hasil$mag, hasil$zona, max)[as.character(ringkasan_zona$zona)])
+ringkasan_zona$longitude <- pusat$longitude[match(ringkasan_zona$zona, pusat$label)]
+ringkasan_zona$latitude  <- pusat$latitude[match(ringkasan_zona$zona, pusat$label)]
+
+knitr::kable(
+  ringkasan_zona[order(-ringkasan_zona$jumlah),
+                 c("zona", "jumlah", "magnitudo", "magnitudo_maks", "kedalaman")],
+  digits = c(0, 0, 2, 1, 1),
+  col.names = c("Zona", "Jumlah gempa", "Magnitudo rata-rata",
+                "Magnitudo terbesar", "Kedalaman rata-rata (km)"),
+  caption = "Ringkasan tiap zona gempa",
+  row.names = FALSE
+)
+```
+
+```{r peta-zona, fig.width = 6.4, fig.height = 5.6}
+ggplot() +
+  geom_sf(data = provinsi, fill = "grey96", colour = "grey80", linewidth = 0.25) +
+  geom_sf(data = wilayah_sf, fill = NA, colour = "#B2182B",
+          linewidth = 0.7, linetype = "22") +
+  geom_polygon(data = cangkang_zona,
+               aes(x = longitude, y = latitude, group = zona, fill = zona),
+               alpha = 0.16, colour = NA) +
+  geom_label(data = kota[c(1, 2, 4), ],
+             aes(x = longitude, y = latitude, label = nama),
+             vjust = 2.2, size = 2.6, colour = "grey35",
+             fill = "white", alpha = 0.75, label.size = 0) +
+  geom_point(data = hasil,
+             aes(x = longitude, y = latitude, colour = zona, shape = zona),
+             size = 2.1, alpha = 0.85) +
+  geom_label(data = pusat, aes(x = longitude, y = latitude, label = huruf),
+             size = 3.8, fontface = "bold", fill = "white", alpha = 0.92,
+             label.size = 0.3) +
+  scale_x_continuous(breaks = c(101, 102, 103, 104)) +
+  scale_y_continuous(breaks = c(-2, -3, -4, -5)) +
+  coord_sf(xlim = range(hasil$longitude) + c(-0.35, 0.35),
+           ylim = range(hasil$latitude) + c(-0.35, 0.45)) +
+  scale_colour_manual(values = pal_klaster[seq_len(k_zona)], name = NULL) +
+  scale_fill_manual(values = pal_klaster[seq_len(k_zona)], guide = "none") +
+  scale_shape_manual(values = c(16, 17, 15, 18, 3, 4, 7, 8)[seq_len(k_zona)],
+                     name = NULL) +
+  guides(colour = guide_legend(nrow = 2), shape = guide_legend(nrow = 2)) +
+  labs(
+    title = sprintf("Gempa Bengkulu terbagi menjadi %d zona", k_zona),
+    subtitle = "Warna area = warna zona. Huruf A, B, C = pusat zona",
+    x = "Bujur (Longitude)", y = "Lintang (Latitude)",
+    caption = "Area: perkiraan batas zona. Nama zona = kota terdekat."
+  ) +
+  theme(legend.position = "bottom", legend.text = element_text(size = 9))
+```
+
+**Cara membaca:** warna menunjukkan zona hasil pengelompokan otomatis. Zona
+terbentuk dari kedekatan lokasi, bukan dari magnitudo. Huruf A, B, C adalah
+"titik pusat" tiap zona dan namanya ada di keterangan bawah. Kalau satu warna
+mengumpul di satu tempat dan tidak bercampur dengan warna lain, berarti
+pemisahannya bagus.
+
+# 6. Klaster jenis gempa: dangkal–kuat atau dalam–lemah?
+
+Selain lokasi, gempa bisa dikelompokkan dari **kedalaman** dan **kekuatannya**. Kedua ukuran ini skalanya berbeda jauh (kedalaman sampai ratusan km, magnitudo hanya 4–7), jadi keduanya disamakan dulu (*standardisasi*) supaya tidak ada yang mendominasi. Jumlah kelompok dipilih dengan aturan yang sama seperti zona.
+
+```{r klaster-jenis}
+fitur <- as.data.frame(scale(hasil[, c("depth", "mag")]))
+names(fitur) <- c("kedalaman", "magnitudo")
+
+pilih_kj <- 2:5
+nilai_j <- do.call(rbind, lapply(pilih_kj, function(k) {
+  km <- kmeans(fitur, centers = k, nstart = 25, iter.max = 200)
+  data.frame(k = k,
+             wss = km$tot.withinss,
+             sil = silhouette_rata(as.matrix(fitur), km$cluster),
+             isi_terkecil = min(table(km$cluster)))
+}))
+
+layak_j <- subset(nilai_j, k >= 3 & isi_terkecil >= isi_min)
+k_jenis <- if (nrow(layak_j) > 0) layak_j$k[which.max(layak_j$sil)] else
+  nilai_j$k[which.max(nilai_j$sil)]
+km_jenis <- kmeans(fitur, centers = k_jenis, nstart = 50, iter.max = 300)
+
+hasil$kelompok_jenis <- km_jenis$cluster
+
+ringkasan_jenis <- aggregate(
+  cbind(magnitudo = hasil$mag, kedalaman = hasil$depth),
+  by = list(kelompok = hasil$kelompok_jenis), FUN = mean
+)
+ringkasan_jenis$jumlah <- as.integer(table(hasil$kelompok_jenis)[
+  as.character(ringkasan_jenis$kelompok)])
+
+# Urutkan dari yang paling dangkal, lalu beri nama sesuai peringkat kedalaman
+ringkasan_jenis <- ringkasan_jenis[order(ringkasan_jenis$kedalaman), ]
+peringkat <- c("Paling dangkal", "Dangkal", "Menengah", "Dalam", "Paling dalam")
+label_dalam <- if (k_jenis == 2) {
+  c("Paling dangkal", "Paling dalam")
+} else {
+  peringkat[round(seq(1, length(peringkat), length.out = k_jenis))]
+}
+label_kuat <- ifelse(ringkasan_jenis$magnitudo >= mean(hasil$mag), "kuat", "lemah")
+ringkasan_jenis$nama <- sprintf("%s \u00b7 %s", label_dalam, label_kuat)
+
+hasil$jenis_gempa <- factor(
+  ringkasan_jenis$nama[match(hasil$kelompok_jenis, ringkasan_jenis$kelompok)],
+  levels = ringkasan_jenis$nama
+)
+
+knitr::kable(
+  ringkasan_jenis[, c("nama", "jumlah", "kedalaman", "magnitudo")],
+  digits = c(0, 0, 1, 2),
+  col.names = c("Kelompok", "Jumlah gempa", "Kedalaman rata-rata (km)",
+                "Magnitudo rata-rata"),
+  caption = sprintf("Ringkasan %d kelompok jenis gempa (k-means pada kedalaman dan magnitudo)", k_jenis),
+  row.names = FALSE
+)
+```
+
+Di data ini, kelompok dengan magnitudo rata-rata tertinggi berada di kedalaman
+menengah, bukan di kedalaman paling dalam. Kedalaman tidak menentukan kekuatan
+gempa.
+
+# 7. Kedalaman per kelompok
+
+```{r boxplot}
+ringkas_kedalaman <- do.call(rbind, lapply(split(hasil, hasil$jenis_gempa), function(g) {
+  q <- quantile(g$depth, c(0.25, 0.5, 0.75))
+  data.frame(kelompok = as.character(g$jenis_gempa[1]),
+             jumlah = nrow(g),
+             minimum = min(g$depth), q1 = q[[1]], median = q[[2]],
+             q3 = q[[3]], maksimum = max(g$depth), rata_rata = mean(g$depth))
+}))
+
+knitr::kable(
+  ringkas_kedalaman,
+  digits = c(0, 0, 1, 1, 1, 1, 1, 1),
+  col.names = c("Kelompok", "Jumlah", "Minimum (km)", "Kuartil 1 (km)",
+                "Median (km)", "Kuartil 3 (km)", "Maksimum (km)",
+                "Rata-rata (km)"),
+  caption = "Sebaran kedalaman tiap kelompok gempa",
+  row.names = FALSE
+)
+```
+
+Tabel ini membaca kedalaman tiap kelompok: median menunjukkan kedalaman tipikal,
+dan selisih kuartil 1 ke kuartil 3 menunjukkan seberapa lebar sebarannya.
+
+# 8. Kesimpulan dan keterbatasan
+
+```{r ringkasan-angka}
+tahun_tersibuk <- as.integer(names(which.max(table(hasil$tahun))))
+kota_tersibuk <- names(which.max(table(hasil$place)))
+cat(sprintf("1. Gempa yang dianalisis: %d dari %d data mentah.\n",
+            nrow(hasil), nrow(mentah)))
+cat(sprintf("2. Magnitudo rata-rata %.2f, terbesar %.1f.\n",
+            mean(hasil$mag), max(hasil$mag)))
+cat(sprintf("3. Kedalaman rata-rata %.1f km, terdalam %.0f km.\n",
+            mean(hasil$depth), max(hasil$depth)))
+cat(sprintf("4. Tahun paling sibuk: %d (%d gempa).\n",
+            tahun_tersibuk, max(table(hasil$tahun))))
+cat(sprintf("5. Jumlah zona lokasi: %d. Jumlah kelompok jenis gempa: %d.\n",
+            k_zona, k_jenis))
+cat(sprintf("6. Lokasi yang paling sering disebut: %s.\n", kota_tersibuk))
+```
+
+Tiga hal yang perlu jujur disebut:
+
+1. **Batas wilayah bukan batas resmi pemetaan.** Batas provinsi dari Natural
+   Earth berskala 1:50 juta ditambah perairan 150 km. Garis pantai dan batasnya
+   bisa berbeda sedikit dari peta resmi Badan Informasi Geospasial.
+2. **Banyak kedalaman menumpuk di angka bulat.** Sebagian kedalaman tercatat
+   tepat 10 km atau 35 km, tanda nilai perkiraan atau nilai default katalog,
+   bukan hasil pengukuran presisi. Ini memengaruhi hasil klaster kedalaman.
+3. **K-means butuh jumlah kelompok ditentukan lebih dulu.** Kita memilih lewat
+   nilai *silhouette*, tetapi hasilnya tetap bergantung pada data yang masuk.
+   Dengan sekitar `r nrow(hasil)` gempa, klaster ini gambaran kasar pola wilayah,
+   bukan kesimpulan geologi.
+
+**Saran:** kalau ingin analisis yang lebih kuat, pakai batas resmi BIG, tambah
+data dari BMKG, dan bandingkan hasil k-means dengan metode lain seperti DBSCAN
+yang tidak memaksa setiap gempa masuk satu kelompok.
+
+# 9. Data bersih
+
+Tabel berikut berisi seluruh gempa di wilayah studi beserta zona dan jenisnya.
+Data yang sama juga ditulis ke `gempa_bengkulu_bersih.csv` setiap kali knit.
+
+```{r data-bersih}
+write.csv(hasil, "gempa_bengkulu_bersih.csv", row.names = FALSE)
+
+knitr::kable(
+  hasil[, c("time", "place", "latitude", "longitude", "depth", "mag",
+            "zona", "jenis_gempa")],
+  digits = c(0, 0, 3, 3, 1, 1, 0, 0),
+  col.names = c("Waktu", "Lokasi", "Lintang", "Bujur", "Kedalaman (km)",
+                "Magnitudo", "Zona", "Jenis gempa"),
+  caption = sprintf("Data bersih: %d gempa di wilayah studi", nrow(hasil)),
+  row.names = FALSE
+)
+```
