@@ -41,11 +41,10 @@ Hasil penyaringan: **332 gempa** (85,3%) masuk wilayah studi, 57 kejadian (14,7%
 |---|---|
 | `Kode/codeR_9_RC.Rmd` | Kode R dan narasi analisis lengkap |
 | `Data/Data Tubes Komstat 2026.csv` | Data mentah USGS, 389 baris, 22 kolom |
-| `Data/gempa_bengkulu_bersih.csv` | Data bersih 332 baris dengan kolom turunan |
 | `PPT/PPT_9_RC.pptx` | Presentasi 10 slide |
 | `Video/Video_9_RC.mp4` | Video dokumentasi proses pengerjaan, 75 detik |
 
-Gambar hasil analisis dihasilkan ulang saat `codeR_9_RC.Rmd` di-knit.
+Data bersih 332 baris dan gambar hasil analisis dihasilkan ulang saat `codeR_9_RC.Rmd` di-knit, jadi tidak disimpan di repo.
 
 ## Metode
 
@@ -65,17 +64,6 @@ install.packages(c("ggplot2", "sf"))
 ```
 
 Buka `Kode/codeR_9_RC.Rmd`, lalu klik **Knit**. Dokumen akan membaca data langsung dari Google Drive yang tertaut di bagian awal kode. Salinan data mentah juga tersedia di `Data/` untuk penggunaan luring.
-
-Kolom turunan pada data bersih:
-
-| Kolom | Arti |
-|---|---|
-| `waktu` | Waktu kejadian dalam format tanggal-jam |
-| `tahun`, `bulan` | Tahun dan bulan kejadian |
-| `klaster_zona` | Nomor klaster hasil K-means koordinat |
-| `zona` | Label zona A, B, atau C |
-| `kelompok_jenis` | Nomor klaster hasil K-means kedalaman–magnitudo |
-| `jenis_gempa` | Label jenis gempa |
 
 ## Sumber data dan alat
 
