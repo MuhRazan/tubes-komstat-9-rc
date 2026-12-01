@@ -42,10 +42,10 @@ Hasil penyaringan: **332 gempa** (85,3%) masuk wilayah studi, 57 kejadian (14,7%
 | `Kode/codeR_9_RC.Rmd` | Kode R dan narasi analisis lengkap |
 | `Data/Data Tubes Komstat 2026.csv` | Data mentah USGS, 389 baris, 22 kolom |
 | `Data/gempa_bengkulu_bersih.csv` | Data bersih 332 baris dengan kolom turunan |
-| `Laporan/gempa_bengkulu.html` | Laporan analisis hasil knit R Markdown |
 | `PPT/PPT_9_RC.pptx` | Presentasi 10 slide |
 | `Video/Video_9_RC.mp4` | Video dokumentasi proses pengerjaan, 75 detik |
-| `plots/` | Gambar hasil analisis: peta, magnitudo, per tahun, heatmap |
+
+Gambar hasil analisis dihasilkan ulang saat `codeR_9_RC.Rmd` di-knit.
 
 ## Metode
 
