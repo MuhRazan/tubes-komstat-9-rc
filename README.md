@@ -40,7 +40,6 @@ Hasil penyaringan: **332 gempa** (85,3%) masuk wilayah studi, 57 kejadian (14,7%
 | Lokasi | Isi |
 |---|---|
 | `Kode/codeR_9_RC.Rmd` | Kode R dan narasi analisis lengkap |
-| `Data/Data Tubes Komstat 2026.csv` | Data mentah USGS, 389 baris, 22 kolom |
 | `PPT/PPT_9_RC.pptx` | Presentasi 10 slide |
 | `Video/Video_9_RC.mp4` | Video dokumentasi proses pengerjaan, 75 detik |
 
@@ -63,7 +62,7 @@ Prasyarat: R 4.x dan RStudio.
 install.packages(c("ggplot2", "sf"))
 ```
 
-Buka `Kode/codeR_9_RC.Rmd`, lalu klik **Knit**. Dokumen akan membaca data langsung dari Google Drive yang tertaut di bagian awal kode. Salinan data mentah juga tersedia di `Data/` untuk penggunaan luring.
+Buka `Kode/codeR_9_RC.Rmd`, lalu klik **Knit**. Dokumen akan membaca data langsung dari Google Drive yang tertaut di bagian awal kode.
 
 ## Sumber data dan alat
 
