@@ -1,7 +1,8 @@
-# Gempa Bengkulu: dari Data Mentah ke Zona Sumber Gempa
+# Jejak Gempa Bengkulu: Analisis Data Seismik 2016-2025
 
-Tugas Besar Komputasi Statistik — Kelompok 9, Kelas RC
-Semester Ganjil 2026/2027
+**Laporan Tugas Besar Kelompok 9**  
+*Studi Sebaran, Kedalaman, dan Frekuensi Gempa Bumi di Provinsi Bengkulu*  
+Komputasi Statistik — Kelas RC · Semester Ganjil 2026/2027
 
 ## Anggota
 
@@ -42,6 +43,7 @@ Hasil penyaringan: **332 gempa** (85,3%) masuk wilayah studi, 57 kejadian (14,7%
 | `Poster/Poster_9_RC.pdf` | Poster A2 |
 | `Laporan/Laporan_9_RC.docx` | Laporan tugas besar |
 | `Kode/codeR_9_RC.Rmd` | Kode R dan narasi analisis lengkap |
+| `Data/gempa_bengkulu_mentah.csv` | Data mentah USGS, 389 baris, 22 kolom |
 | `Video/Video_9_RC.mp4` | Video dokumentasi proses pengerjaan, 75 detik |
 | `PPT/PPT_9_RC.pptx` | Presentasi 10 slide |
 
@@ -64,7 +66,7 @@ Prasyarat: R 4.x dan RStudio.
 install.packages(c("ggplot2", "sf"))
 ```
 
-Buka `Kode/codeR_9_RC.Rmd`, lalu klik **Knit**. Dokumen akan membaca data langsung dari Google Drive yang tertaut di bagian awal kode.
+Buka `Kode/codeR_9_RC.Rmd`, lalu klik **Knit**. Dokumen akan membaca data langsung dari Google Drive yang tertaut di bagian awal kode. Salinan data mentah disertakan di `Data/` untuk arsip.
 
 ## Sumber data dan alat
 

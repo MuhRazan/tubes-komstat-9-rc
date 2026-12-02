@@ -1,0 +1,390 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2025-12-24T13:34:31.289Z,-2.862,101.1384,62.216,4.5,mb,40,189,2.346,0.75,us,us7000rq49,2026-04-01T22:48:53.040Z,"93 km SSW of Sungai Penuh, Indonesia",earthquake,9.9,9.426,0.104,27,reviewed,us,us
+2025-12-24T05:30:32.027Z,-4.5297,102.6053,59.001,4.8,mb,64,94,0.388,0.9,us,us7000rkj2,2026-04-01T22:48:00.040Z,"89 km SSE of Bengkulu, Indonesia",earthquake,7.56,4.619,0.075,55,reviewed,us,us
+2025-12-14T00:58:15.106Z,-3.2368,101.3683,58.687,5.2,mb,84,125,1.938,0.77,us,us6000rur4,2026-03-10T22:18:40.040Z,"117 km WNW of Bengkulu, Indonesia",earthquake,6.98,7.137,0.069,70,reviewed,us,us
+2025-11-11T21:55:36.440Z,-4.5677,102.7394,62.773,4.2,mb,31,145,0.298,0.36,us,us7000regt,2026-01-29T22:05:24.040Z,"82 km SW of Pagar Alam, Indonesia",earthquake,8.29,5.39,0.121,19,reviewed,us,us
+2025-10-23T10:37:25.668Z,-4.5589,102.77,65.855,4.8,mb,57,145,0.27,0.63,us,us6000riui,2026-01-15T22:46:48.040Z,"79 km SW of Pagar Alam, Indonesia",earthquake,8.49,4.77,0.076,54,reviewed,us,us
+2025-10-16T12:50:37.199Z,-2.5818,101.9963,136.268,4.3,mb,37,131,2.01,1.12,us,us6000rlwr,2026-01-09T15:38:45.040Z,"88 km SE of Sungai Penuh, Indonesia",earthquake,8.23,6.246,0.111,23,reviewed,us,us
+2025-10-08T08:09:03.677Z,-4.2717,102.1788,52.473,4.9,mb,62,89,0.78,0.83,us,us6000rfke,2026-01-01T23:11:04.040Z,"52 km S of Bengkulu, Indonesia",earthquake,7.03,6.819,0.082,46,reviewed,us,us
+2025-10-03T11:03:19.368Z,-3.0811,101.266,61.92,5.1,mb,111,107,2.111,0.8,us,us6000reh2,2025-12-19T22:49:50.040Z,"114 km S of Sungai Penuh, Indonesia",earthquake,8.61,5.702,0.055,107,reviewed,us,us
+2025-09-14T14:49:45.298Z,-2.809,101.0948,75.477,5.3,mb,116,57,2.413,0.76,us,us7000qw63,2025-12-03T03:58:32.040Z,"89 km SSW of Sungai Penuh, Indonesia",earthquake,8.77,5.059,0.045,163,reviewed,us,us
+2025-08-30T13:35:34.169Z,-4.8112,103.0418,65.038,5,mb,93,50,0.456,0.99,us,us7000qsk1,2025-11-19T21:59:45.040Z,"89 km SSW of Pagar Alam, Indonesia",earthquake,8.37,4.568,0.055,106,reviewed,us,us
+2025-08-26T04:26:53.486Z,-4.5264,102.5996,64.307,4.3,mb,22,196,0.391,0.38,us,us7000qxdi,2025-11-12T16:25:49.040Z,"88 km SSE of Bengkulu, Indonesia",earthquake,6.65,6.726,0.16,11,reviewed,us,us
+2025-08-10T03:27:03.691Z,-4.3385,102.3186,58.597,4.9,mb,47,142,0.636,0.75,us,us6000qzjy,2025-10-25T13:40:37.040Z,"59 km S of Bengkulu, Indonesia",earthquake,8.05,6.481,0.077,56,reviewed,us,us
+2025-08-03T05:34:31.282Z,-4.5409,102.379,47.958,4.6,mb,31,70,0.602,0.77,us,us7000qr27,2025-10-17T22:51:42.040Z,"82 km S of Bengkulu, Indonesia",earthquake,8.64,7.584,0.114,23,reviewed,us,us
+2025-07-25T15:30:10.218Z,-2.7821,102.3375,170.385,4.4,mb,43,151,1.685,0.76,us,us6000qv4u,2025-10-11T20:57:14.040Z,"78 km NNW of Curup, Indonesia",earthquake,11.69,8.85,0.092,34,reviewed,us,us
+2025-07-25T03:20:11.338Z,-3.233,101.2736,35,5.1,mb,91,50,2.018,0.67,us,us6000quzc,2025-10-11T20:57:11.040Z,"126 km WNW of Bengkulu, Indonesia",earthquake,9.46,1.828,0.054,116,reviewed,us,us
+2025-07-18T19:33:27.738Z,-3.5108,101.305,43.266,4.3,mb,43,146,1.85,0.85,us,us6000qwmc,2025-10-03T18:41:42.040Z,"111 km WNW of Bengkulu, Indonesia",earthquake,9.87,8.262,0.106,29,reviewed,us,us
+2025-07-02T14:27:38.212Z,-3.802,101.8076,58.101,4.8,mb,90,89,1.272,0.56,us,us7000qa74,2025-09-12T16:23:05.040Z,"50 km W of Bengkulu, Indonesia",earthquake,7.31,7.344,0.064,75,reviewed,us,us
+2025-06-26T19:55:02.719Z,-3.978,101.4954,34.424,4.3,mb,27,138,1.505,0.83,us,us7000q8zh,2025-09-04T20:39:59.040Z,"87 km WSW of Bengkulu, Indonesia",earthquake,4.6,6.587,0.129,17,reviewed,us,us
+2025-06-17T14:06:18.711Z,-4.2865,102.4076,69.631,4.4,mb,33,168,0.551,0.53,us,us6000qktj,2025-08-22T20:26:03.040Z,"56 km SSE of Bengkulu, Indonesia",earthquake,10.25,6.158,0.117,24,reviewed,us,us
+2025-06-17T13:35:20.705Z,-4.8915,102.9727,65.331,4.7,mb,84,92,0.528,0.7,us,us6000qktd,2025-08-22T20:26:03.040Z,"100 km SSW of Pagar Alam, Indonesia",earthquake,7.12,6.113,0.067,75,reviewed,us,us
+2025-06-15T19:44:28.228Z,-4.4037,101.527,36.269,4.4,mb,42,144,1.425,0.5,us,us6000qkgx,2025-08-22T20:26:01.040Z,"105 km SW of Bengkulu, Indonesia",earthquake,9.15,7.493,0.092,34,reviewed,us,us
+2025-06-02T10:41:49.719Z,-4.7319,102.6005,62.855,4.7,mb,46,160,0.511,0.96,us,us6000qhe7,2025-08-16T21:54:14.040Z,"106 km SW of Pagar Alam, Indonesia",earthquake,7.65,5.6,0.096,33,reviewed,us,us
+2025-05-27T08:09:40.280Z,-3.7105,101.6678,49.471,4.9,mb,75,64,1.438,0.86,us,us7000q1qx,2025-08-13T15:14:33.040Z,"67 km W of Bengkulu, Indonesia",earthquake,7.16,6.871,0.062,82,reviewed,us,us
+2025-05-22T19:52:36.892Z,-3.9908,102.2539,47,5.7,mww,114,58,0.79,0.64,us,us7000q0w7,2025-08-13T15:14:30.040Z,"21 km S of Bengkulu, Indonesia",earthquake,5.52,1.927,0.047,44,reviewed,us,us
+2025-05-14T03:16:57.920Z,-4.372,102.3469,56.753,4.8,mb,56,95,0.607,0.91,us,us7000pz3s,2025-07-25T17:06:14.040Z,"63 km S of Bengkulu, Indonesia",earthquake,5.97,6.594,0.083,45,reviewed,us,us
+2025-03-09T18:29:21.184Z,-2.729,101.1611,49.739,4.5,mb,37,132,2.384,0.9,us,us6000pxts,2025-05-16T17:30:04.040Z,"78 km SSW of Sungai Penuh, Indonesia",earthquake,8.65,8.008,0.099,30,reviewed,us,us
+2025-02-19T16:26:53.490Z,-4.9135,101.8911,34.617,4.4,mb,18,206,1.195,0.52,us,us6000pvuz,2025-05-06T21:39:13.040Z,"129 km SSW of Bengkulu, Indonesia",earthquake,8.03,8.335,0.179,9,reviewed,us,us
+2025-02-12T10:13:57.889Z,-3.8101,103.3932,131.911,4.7,mb,89,51,0.699,0.9,us,us7000pd3a,2025-05-02T16:26:15.040Z,"16 km W of Lahat, Indonesia",earthquake,4.47,6.035,0.067,68,reviewed,us,us
+2025-02-08T05:36:12.424Z,-3.8475,102.7441,142.271,4.4,mb,21,143,0.551,0.36,us,us7000pds2,2025-04-26T14:47:10.040Z,"48 km SSE of Curup, Indonesia",earthquake,11.89,6.646,0.149,13,reviewed,us,us
+2025-02-02T13:38:43.494Z,-2.539,101.7649,149.115,4.5,mb,43,104,2.165,0.53,us,us7000patm,2025-04-15T20:55:28.040Z,"67 km SE of Sungai Penuh, Indonesia",earthquake,10.38,7.955,0.077,53,reviewed,us,us
+2025-01-16T01:07:26.885Z,-3.0604,102.7701,198.437,4.6,mb,79,126,1.304,0.71,us,us6000pkbn,2025-03-29T22:12:40.040Z,"27 km NNW of Lubuklinggau, Indonesia",earthquake,9.57,7.176,0.065,71,reviewed,us,us
+2025-01-03T14:44:43.033Z,-4.8117,102.8052,63.724,4.8,mb,75,93,0.473,0.63,us,us6000phl7,2025-03-17T21:34:27.040Z,"99 km SSW of Pagar Alam, Indonesia",earthquake,7.99,5.989,0.061,83,reviewed,us,us
+2024-12-11T10:23:35.347Z,-4.3369,102.6968,68.478,5.1,mb,83,53,0.259,0.52,us,us7000nxth,2025-02-18T20:02:55.040Z,"70 km WSW of Pagar Alam, Indonesia",earthquake,4.97,4.886,0.068,71,reviewed,us,us
+2024-12-09T21:26:16.626Z,-4.2272,103.612,81.713,4.4,mb,17,129,0.668,0.34,us,us7000p0dk,2025-02-18T20:02:52.040Z,"38 km SSW of Tanjungagung, Indonesia",earthquake,12.99,9.649,0.19,10,reviewed,us,us
+2024-12-09T07:41:02.297Z,-3.7336,101.5622,50.228,4.5,mb,37,164,1.523,0.5,us,us7000p0d5,2025-02-18T20:02:50.040Z,"78 km W of Bengkulu, Indonesia",earthquake,9.06,8.227,0.111,24,reviewed,us,us
+2024-12-03T18:28:27.053Z,-3.1819,103.1427,219.447,4.3,mb,28,129,1.185,1.01,us,us7000nzby,2025-02-15T18:31:23.040Z,"33 km ENE of Lubuklinggau, Indonesia",earthquake,9.47,7.779,0.126,18,reviewed,us,us
+2024-11-24T21:02:45.198Z,-4.2059,103.7393,10,4.4,mb,28,84,0.796,1.09,us,us6000p7hn,2025-01-30T17:00:33.040Z,"30 km SSW of Tanjungagung, Indonesia",earthquake,5.88,1.864,0.123,19,reviewed,us,us
+2024-11-20T00:28:51.548Z,-3.352,102.0971,102.612,4.2,mb,15,161,1.318,0.91,us,us7000nw5k,2025-01-30T17:00:36.040Z,"48 km WNW of Curup, Indonesia",earthquake,14.18,10.341,0.176,9,reviewed,us,us
+2024-11-11T03:53:05.305Z,-2.4311,101.8325,201.23,4.1,mb,17,114,2.22,0.71,us,us7000nupv,2025-01-26T16:30:44.040Z,"64 km SE of Sungai Penuh, Indonesia",earthquake,11.63,8.326,0.151,12,reviewed,us,us
+2024-10-24T14:49:09.454Z,-3.1689,102.8213,187.872,4.2,mb,36,130,1.191,0.66,us,us7000nmy8,2025-01-04T23:07:54.040Z,"14 km NNW of Lubuklinggau, Indonesia",earthquake,11.07,8.127,0.102,27,reviewed,us,us
+2024-10-12T01:37:35.985Z,-4.904,101.6248,35,4.7,mb,35,168,6.824,1.25,us,us6000ny82,2024-12-23T15:47:00.040Z,"141 km SSW of Bengkulu, Indonesia",earthquake,4.55,1.941,0.104,29,reviewed,us,us
+2024-10-02T16:20:48.904Z,-4.5228,101.7851,35,4.6,mb,49,140,1.178,0.84,us,us6000nw47,2024-12-14T14:50:20.040Z,"96 km SW of Bengkulu, Indonesia",earthquake,8.4,1.927,0.095,34,reviewed,us,us
+2024-09-23T20:45:23.119Z,-4.6309,102.6663,62.263,4.8,mb,56,133,0.394,0.59,us,us6000ntyq,2024-12-06T19:30:12.040Z,"92 km SW of Pagar Alam, Indonesia",earthquake,7.19,5.564,0.074,57,reviewed,us,us
+2024-09-17T05:14:23.621Z,-4.873,103.0084,64.857,4.4,mb,13,180,0.512,0.62,us,us6000nt2a,2024-11-23T23:26:04.040Z,"97 km SSW of Pagar Alam, Indonesia",earthquake,9.94,5.933,0.179,9,reviewed,us,us
+2024-09-14T19:49:32.116Z,-4.6907,101.7678,38.895,4.4,mb,29,155,1.229,0.68,us,us7000ndue,2024-11-21T22:58:57.040Z,"112 km SSW of Bengkulu, Indonesia",earthquake,9.74,6.42,0.123,19,reviewed,us,us
+2024-08-24T16:54:28.897Z,-4.5066,102.0653,11.915,5,mww,175,27,0.9,0.78,us,us7000n97n,2024-11-02T21:29:00.040Z,"81 km SSW of Bengkulu, Indonesia",earthquake,6.46,3.053,0.093,11,reviewed,us,us
+2024-08-24T02:47:23.423Z,-3.2937,101.7684,10.862,4.5,mb,31,104,1.589,0.89,us,us6000nu3t,2024-11-02T21:28:21.040Z,"78 km NW of Bengkulu, Indonesia",earthquake,6.69,4.215,0.15,15,reviewed,us,us
+2024-07-31T19:27:43.664Z,-2.7571,102.5208,194.23,4.1,mb,17,144,1.651,0.36,us,us7000n7f1,2024-10-11T19:39:12.040Z,"70 km NNW of Lubuklinggau, Indonesia",earthquake,12.03,10.248,0.214,6,reviewed,us,us
+2024-07-16T02:53:09.617Z,-4.1759,102.0879,71.708,4.9,mb,61,62,0.885,0.69,us,us7000mzh0,2024-09-28T22:41:55.040Z,"45 km SSW of Bengkulu, Indonesia",earthquake,7.96,4.324,0.065,74,reviewed,us,us
+2024-07-05T18:51:53.399Z,-4.345,102.1892,53.17,4.8,mb,63,109,0.764,0.63,us,us7000mxbt,2024-09-12T21:52:29.040Z,"60 km S of Bengkulu, Indonesia",earthquake,7.02,5.799,0.081,53,reviewed,us,us
+2024-07-05T00:06:30.556Z,-4.5917,102.6794,63.366,4.4,mb,29,180,0.359,0.4,us,us7000myt4,2024-09-12T21:52:32.040Z,"88 km SW of Pagar Alam, Indonesia",earthquake,8.21,5.141,0.139,15,reviewed,us,us
+2024-06-28T16:29:46.139Z,-3.4353,101.6325,72.568,4.5,mb,38,182,1.608,0.66,us,us6000n8z5,2024-09-04T21:57:43.040Z,"81 km WNW of Bengkulu, Indonesia",earthquake,10.04,8.743,0.108,25,reviewed,us,us
+2024-06-25T15:56:40.985Z,-4.6356,101.8404,35.104,4.2,mb,40,175,1.145,0.64,us,us6000n9wh,2024-09-04T21:57:40.040Z,"103 km SSW of Bengkulu, Indonesia",earthquake,7.37,2.47,0.113,26,reviewed,us,us
+2024-06-15T15:31:02.395Z,-4.868,103.0097,66.241,4.7,mb,93,96,0.508,0.72,us,us7000msnz,2024-08-23T18:04:17.040Z,"96 km SSW of Pagar Alam, Indonesia",earthquake,8.42,5.114,0.064,79,reviewed,us,us
+2024-06-02T19:27:22.713Z,-3.1404,102.8632,204.928,4.2,mb,40,64,1.215,0.54,us,us7000mppf,2024-08-06T20:32:50.040Z,"17 km N of Lubuklinggau, Indonesia",earthquake,9.59,7.108,0.101,27,reviewed,us,us
+2024-06-01T23:57:11.992Z,-4.5789,102.0216,40.394,4.6,mb,52,127,0.956,0.8,us,us7000mpjb,2024-08-06T20:32:50.040Z,"90 km SSW of Bengkulu, Indonesia",earthquake,3.25,7.207,0.096,32,reviewed,us,us
+2024-06-01T21:22:46.134Z,-4.0474,101.045,10,4,mb,16,206,1.931,0.54,us,us7000mqz1,2024-08-06T20:32:52.040Z,"138 km WSW of Bengkulu, Indonesia",earthquake,8.8,1.786,0.212,6,reviewed,us,us
+2024-05-30T09:35:54.586Z,-3.8294,101.4887,46.458,4.8,mb,57,131,1.555,1.06,us,us7000mnyf,2024-08-06T20:32:48.040Z,"86 km W of Bengkulu, Indonesia",earthquake,8.29,6.685,0.088,40,reviewed,us,us
+2024-05-23T23:25:13.007Z,-3.8331,101.7888,63.19,4.5,mb,50,101,1.276,0.55,us,us6000n0li,2024-08-06T02:09:48.040Z,"53 km W of Bengkulu, Indonesia",earthquake,7.63,6.563,0.099,30,reviewed,us,us
+2024-05-21T00:53:59.757Z,-4.9066,103.0257,64.18,4.9,mb,116,58,0.547,0.37,us,us6000mzxx,2024-08-06T02:09:48.040Z,"100 km SSW of Pagar Alam, Indonesia",earthquake,3.93,4.793,0.058,93,reviewed,us,us
+2024-05-17T00:20:56.836Z,-3.3737,101.9303,110.347,4.4,mb,18,182,1.417,0.51,us,us6000n0hj,2024-07-26T23:58:10.040Z,"60 km NW of Bengkulu, Indonesia",earthquake,11.55,9.312,0.179,9,reviewed,us,us
+2024-05-14T15:36:36.693Z,-2.7214,101.6703,10,4.3,mb,24,134,2.073,1.02,us,us6000n02m,2024-07-26T23:58:08.040Z,"79 km SSE of Sungai Penuh, Indonesia",earthquake,6.01,1.901,0.201,9,reviewed,us,us
+2024-05-10T15:20:47.225Z,-3.5015,101.5725,57.076,4.9,mb,52,61,1.622,0.94,us,us6000mxrs,2024-07-20T22:20:06.040Z,"83 km WNW of Bengkulu, Indonesia",earthquake,8.91,5.909,0.087,46,reviewed,us,us
+2024-05-09T14:30:30.971Z,-4.7178,103.7172,151.307,4.2,mb,22,169,0.838,1.04,us,us6000mxip,2024-07-20T22:20:04.040Z,"82 km SW of Baturaja, Indonesia",earthquake,10.18,8.873,0.167,13,reviewed,us,us
+2024-04-17T04:06:25.476Z,-4.8774,102.655,55.043,4.2,mb,20,143,0.595,0.41,us,us6000mtq4,2024-06-25T21:02:27.040Z,"114 km SW of Pagar Alam, Indonesia",earthquake,4.1,6.862,0.215,6,reviewed,us,us
+2024-04-13T17:19:14.458Z,-3.256,102.957,172.991,4.1,mb,31,61,1.098,0.72,us,us7000md80,2024-06-17T02:15:26.040Z,"11 km ENE of Lubuklinggau, Indonesia",earthquake,7.81,5.875,0.126,19,reviewed,us,us
+2024-04-09T00:58:31.730Z,-4.8484,103.0229,67.106,4.7,mb,93,61,0.489,0.65,us,us7000maw5,2024-06-17T02:14:54.040Z,"94 km SSW of Pagar Alam, Indonesia",earthquake,8.37,5.109,0.064,75,reviewed,us,us
+2024-04-07T13:40:05.588Z,-2.6673,102.2183,186.235,4.1,mb,18,153,1.836,0.81,us,us7000mcgk,2024-06-12T21:52:00.040Z,"94 km NNW of Curup, Indonesia",earthquake,12.16,11.552,0.184,8,reviewed,us,us
+2024-03-23T13:20:28.536Z,-4.5597,102.7307,62.692,5.3,mww,107,28,0.299,0.91,us,us6000mkqg,2024-05-27T14:19:22.040Z,"82 km SW of Pagar Alam, Indonesia",earthquake,8.04,3.824,0.078,16,reviewed,us,us
+2024-03-23T05:05:12.521Z,-4.652,101.9841,52.6,4.7,mb,35,157,3.219,0.56,us,us6000mknq,2024-05-27T14:19:22.040Z,"99 km SSW of Bengkulu, Indonesia",earthquake,9.44,6.665,0.12,21,reviewed,us,us
+2024-03-14T01:29:43.342Z,-4.4541,102.8036,64.945,4.3,mb,24,137,0.178,0.37,us,us6000mjyv,2024-05-18T21:24:01.040Z,"68 km SW of Pagar Alam, Indonesia",earthquake,6.15,5.875,0.168,10,reviewed,us,us
+2024-03-13T09:34:19.316Z,-3.8292,101.774,61.252,4.3,mb,18,183,1.291,0.76,us,us6000mjst,2024-05-18T21:23:55.040Z,"54 km W of Bengkulu, Indonesia",earthquake,10.5,9.55,0.188,8,reviewed,us,us
+2024-03-06T03:41:56.121Z,-3.2215,102.1651,84.089,4.3,mb,15,119,1.379,0.25,us,us6000mig6,2024-05-15T17:35:05.040Z,"48 km NW of Curup, Indonesia",earthquake,8.86,7.062,0.188,8,reviewed,us,us
+2024-03-04T06:55:13.747Z,-4.8792,102.8413,63.154,4.9,mb,99,119,0.528,0.38,us,us6000mglu,2024-05-15T17:35:07.040Z,"104 km SSW of Pagar Alam, Indonesia",earthquake,8.06,1.813,0.06,92,reviewed,us,us
+2024-02-16T06:55:27.324Z,-4.3583,102.5213,64.571,4.2,mb,18,165,0.433,0.58,us,us7000m0kn,2024-04-24T14:42:06.040Z,"67 km SSE of Bengkulu, Indonesia",earthquake,11.11,7.231,0.167,10,reviewed,us,us
+2024-02-06T00:03:55.087Z,-3.2977,101.5268,68.868,4.4,mb,24,182,1.774,0.46,us,us7000ly14,2024-04-20T19:33:12.040Z,"99 km NW of Bengkulu, Indonesia",earthquake,7.96,9.082,0.178,9,reviewed,us,us
+2023-12-06T13:20:59.785Z,-2.9481,102.9623,237.734,4.3,mb,18,143,1.403,0.35,us,us7000liep,2024-02-10T23:47:38.040Z,"39 km NNE of Lubuklinggau, Indonesia",earthquake,9.44,5.304,0.153,12,reviewed,us,us
+2023-12-02T13:42:04.550Z,-3.4668,102.0368,116.82,4.8,mb,57,99,1.276,1.01,us,us7000lfeq,2024-02-06T21:53:58.040Z,"44 km NW of Bengkulu, Indonesia",earthquake,8.64,3.673,0.077,52,reviewed,us,us
+2023-11-15T05:11:04.546Z,-3.5315,101.4988,56.133,4.8,mb,72,70,1.671,0.55,us,us6000lnhf,2024-01-26T16:37:42.040Z,"90 km WNW of Bengkulu, Indonesia",earthquake,7.2,5.511,0.078,51,reviewed,us,us
+2023-11-12T09:12:15.925Z,-4.2774,102.1082,53.91,4.1,mb,28,70,0.849,0.83,us,us6000lnvw,2024-01-26T16:37:46.040Z,"55 km SSW of Bengkulu, Indonesia",earthquake,7.04,6.915,0.145,13,reviewed,us,us
+2023-11-11T20:13:02.825Z,-3.4734,101.5887,56.319,4.4,mb,31,130,1.624,0.53,us,us6000lnun,2024-01-13T23:09:50.040Z,"83 km WNW of Bengkulu, Indonesia",earthquake,12.33,8.104,0.134,16,reviewed,us,us
+2023-11-03T05:52:44.631Z,-4.7129,101.9319,64.804,4.7,mb,46,117,1.079,0.55,us,us7000l8ib,2024-01-10T06:01:46.040Z,"107 km SSW of Bengkulu, Indonesia",earthquake,9.39,7.43,0.098,32,reviewed,us,us
+2023-10-29T00:56:05.497Z,-4.2937,102.0246,55.976,5.1,mb,143,59,0.931,0.97,us,us7000l79t,2024-01-10T06:01:06.040Z,"60 km SSW of Bengkulu, Indonesia",earthquake,6.02,4.188,0.057,98,reviewed,us,us
+2023-10-15T19:59:36.529Z,-3.6264,101.8627,72.465,4.3,mb,29,138,1.312,0.47,us,us6000lgv3,2023-12-26T21:24:43.040Z,"48 km WNW of Bengkulu, Indonesia",earthquake,6.88,7.752,0.137,15,reviewed,us,us
+2023-09-05T08:38:50.653Z,-4.3075,102.1942,55.212,4.9,mb,59,48,0.761,0.62,us,us7000ktct,2023-11-17T19:47:49.040Z,"56 km S of Bengkulu, Indonesia",earthquake,7.66,5.886,0.083,45,reviewed,us,us
+2023-09-04T04:50:21.746Z,-3.5143,101.6098,78.282,4.2,mb,15,182,1.584,0.59,us,us7000ku8r,2023-11-17T19:47:51.040Z,"79 km WNW of Bengkulu, Indonesia",earthquake,11.04,8.081,0.235,5,reviewed,us,us
+2023-09-02T11:24:59.352Z,-2.7139,102.0854,150.707,4.1,mb,14,159,1.852,0.31,us,us7000ktyg,2023-11-04T21:36:32.040Z,"96 km NNW of Curup, Indonesia",earthquake,9.34,10.952,0.213,6,reviewed,us,us
+2023-08-09T23:26:01.647Z,-3.1166,101.1695,52.426,4.9,mb,87,66,2.169,0.48,us,us6000kyys,2023-10-17T22:01:29.040Z,"119 km SSW of Sungai Penuh, Indonesia",earthquake,8,5.818,0.069,66,reviewed,us,us
+2023-08-09T23:18:35.870Z,-2.4641,101.1067,76.873,4.5,mb,75,41,2.637,0.44,us,us6000kyyq,2023-10-17T22:01:29.040Z,"55 km SW of Sungai Penuh, Indonesia",earthquake,7.1,4.859,0.074,54,reviewed,us,us
+2023-08-08T15:30:54.712Z,-4.2168,101.9884,66.983,4.9,mb,80,76,0.975,0.65,us,us6000kyng,2023-10-17T22:01:28.040Z,"55 km SW of Bengkulu, Indonesia",earthquake,8.76,3.381,0.076,54,reviewed,us,us
+2023-07-23T00:44:00.220Z,-4.8352,102.9967,67.921,4.5,mb,33,163,0.473,0.44,us,us6000kx1m,2023-09-30T21:36:34.040Z,"southern Sumatra, Indonesia",earthquake,9.22,2.838,0.127,18,reviewed,us,us
+2023-07-10T05:30:39.981Z,-4.7229,102.035,49.448,4.3,mb,17,206,0.986,0.34,us,us7000kgk8,2023-09-16T19:16:20.040Z,"105 km SSW of Bengkulu, Indonesia",earthquake,10.2,9.586,0.177,9,reviewed,us,us
+2023-06-01T23:47:58.293Z,-3.7795,101.4329,48.194,4.2,mb,34,183,1.625,0.52,us,us7000k5n4,2023-08-05T22:07:46.040Z,"92 km W of Bengkulu, Indonesia",earthquake,8.23,9.012,0.115,21,reviewed,us,us
+2023-05-14T05:27:32.389Z,-4.7487,101.9337,35,4.3,mb,23,165,1.089,0.67,us,us6000kcvl,2023-07-24T01:17:06.040Z,"111 km SSW of Bengkulu, Indonesia",earthquake,7.29,1.903,0.142,15,reviewed,us,us
+2023-04-24T11:35:44.675Z,-4.889,102.968,66.805,4.7,mb,67,61,0.525,0.51,us,us6000k6ra,2023-07-11T01:45:26.040Z,"100 km SSW of Pagar Alam, Indonesia",earthquake,8.51,5.169,0.074,55,reviewed,us,us
+2023-04-18T22:39:31.391Z,-3.7721,101.8354,61.569,4.5,mb,57,170,1.261,0.66,us,us6000k5eb,2023-07-03T02:47:14.040Z,"47 km W of Bengkulu, Indonesia",earthquake,9.05,8.21,0.086,40,reviewed,us,us
+2023-04-17T11:05:55.812Z,-4.8734,102.9421,62.556,5.1,mww,118,40,0.51,0.61,us,us6000k50n,2023-07-03T02:47:32.040Z,"99 km SSW of Pagar Alam, Indonesia",earthquake,7.37,4.621,0.086,13,reviewed,us,us
+2023-04-15T15:07:07.600Z,-4.8305,102.9546,62.192,5.5,mww,172,65,0.467,0.78,us,us6000k4pf,2023-06-17T21:36:56.040Z,"94 km SSW of Pagar Alam, Indonesia",earthquake,6.11,3.977,0.073,18,reviewed,us,us
+2023-04-04T01:13:37.505Z,-4.9151,102.876,66.107,4.4,mb,29,181,0.557,0.63,us,us6000k3ii,2023-06-13T03:13:09.040Z,"106 km SSW of Pagar Alam, Indonesia",earthquake,8.5,5.973,0.179,9,reviewed,us,us
+2023-03-19T19:30:14.517Z,-3.7623,101.8745,63.378,5,mb,105,62,1.231,0.79,us,us7000jlbf,2023-05-26T21:54:06.040Z,"43 km W of Bengkulu, Indonesia",earthquake,8.29,5.578,0.052,117,reviewed,us,us
+2023-03-14T04:38:01.908Z,-2.8431,102.9013,224.239,4.2,mb,26,97,1.508,0.54,us,us7000jkwc,2023-05-20T23:20:34.040Z,"50 km N of Lubuklinggau, Indonesia",earthquake,11.86,7.879,0.137,15,reviewed,us,us
+2023-03-03T00:36:47.457Z,-3.8512,101.8071,57.716,5,mww,121,41,1.252,0.7,us,us7000jgy8,2023-05-08T02:00:30.040Z,"southern Sumatra, Indonesia",earthquake,7.03,2.991,0.098,10,reviewed,us,us
+2023-02-20T20:13:51.045Z,-4.2796,102.192,54.981,4.8,mb,106,56,0.766,0.71,us,us6000jqe3,2023-04-29T21:57:18.040Z,"southern Sumatra, Indonesia",earthquake,7.86,3.173,0.058,92,reviewed,us,us
+2023-02-06T09:51:27.268Z,-3.1461,102.0758,114.239,4.3,mb,27,170,1.492,0.81,us,us6000jnsy,2023-04-15T21:40:02.040Z,"61 km NW of Curup, Indonesia",earthquake,13.25,6.742,0.138,15,reviewed,us,us
+2023-01-28T10:24:30.711Z,-3.0656,102.7601,226.048,4.1,mb,28,133,1.301,0.49,us,us6000jmw2,2023-04-11T18:51:50.040Z,"27 km NNW of Lubuklinggau, Indonesia",earthquake,7.88,7.305,0.14,15,reviewed,us,us
+2023-01-14T19:28:12.327Z,-3.8072,101.3371,48.613,4.2,mb,24,187,1.706,0.75,us,us7000j6d9,2023-03-20T06:04:05.040Z,"southern Sumatra, Indonesia",earthquake,9.89,4.388,0.175,9,reviewed,us,us
+2023-01-01T04:09:32.814Z,-4.7803,102.7675,63.787,4.3,mb,17,187,0.457,0.51,us,us7000j3xm,2023-03-11T22:51:45.040Z,"99 km SSW of Pagar Alam, Indonesia",earthquake,10.25,6.579,0.238,5,reviewed,us,us
+2022-12-25T12:42:23.924Z,-4.7899,102.4446,43.616,4.2,mb,21,152,0.664,0.44,us,us7000j2jk,2023-03-07T19:00:04.040Z,"111 km S of Bengkulu, Indonesia",earthquake,6.29,8.021,0.159,11,reviewed,us,us
+2022-12-17T19:55:41.390Z,-4.5697,103.1582,95.712,4.4,mb,40,180,0.29,0.44,us,us7000j0fr,2023-02-28T23:06:23.040Z,"61 km S of Pagar Alam, Indonesia",earthquake,8.65,5.496,0.117,21,reviewed,us,us
+2022-12-16T21:38:32.699Z,-3.3182,102.9661,190.378,4.4,mb,72,123,1.035,0.52,us,us6000j9ur,2023-02-18T22:04:18.040Z,"11 km ESE of Lubuklinggau, Indonesia",earthquake,7.67,4.3,0.075,52,reviewed,us,us
+2022-11-26T00:10:53.818Z,-2.2952,101.9871,167.887,4.2,mb,50,61,2.268,0.5,us,us7000isgj,2023-02-05T23:23:51.040Z,"71 km ESE of Sungai Penuh, Indonesia",earthquake,6.4,6.024,0.105,25,reviewed,us,us
+2022-11-20T18:44:27.574Z,-4.6466,101.1048,38.102,4.1,mb,12,201,1.867,0.87,us,us7000is52,2023-01-30T06:00:27.040Z,"southern Sumatra, Indonesia",earthquake,13.73,8.399,0.184,9,reviewed,us,us
+2022-10-14T17:40:42.734Z,-3.7635,103.68,11.291,4.3,mb,33,93,0.935,1.25,us,us6000itpt,2022-12-17T22:54:11.040Z,"15 km E of Lahat, Indonesia",earthquake,3.51,4.328,0.129,19,reviewed,us,us
+2022-10-06T08:14:54.127Z,-3.4193,102.3837,108.524,4,mb,18,168,1.095,0.44,us,us6000isz8,2022-12-10T22:54:05.040Z,"16 km WNW of Curup, Indonesia",earthquake,14.57,7.061,0.173,11,reviewed,us,us
+2022-10-01T13:50:16.128Z,-3.83,101.8367,59.88,4.9,mb,58,95,1.234,0.71,us,us6000ipzr,2022-12-10T22:52:32.040Z,"47 km W of Bengkulu, Indonesia",earthquake,8.23,7.378,0.094,39,reviewed,us,us
+2022-09-08T17:52:49.321Z,-4.2333,102.2088,56.123,4.8,mb,71,48,0.755,0.74,us,us6000ii8h,2022-11-15T19:05:49.040Z,"48 km S of Bengkulu, Indonesia",earthquake,6.01,4.604,0.071,62,reviewed,us,us
+2022-09-07T18:09:35.437Z,-3.19,101.4217,34,5.4,mww,137,39,1.922,0.82,us,us6000ihx6,2022-11-15T19:05:46.040Z,"115 km NW of Bengkulu, Indonesia",earthquake,7.53,1.761,0.093,11,reviewed,us,us
+2022-08-25T03:21:30.680Z,-4.7217,101.7512,35,5,mb,70,66,1.253,0.73,us,us7000i285,2022-11-01T15:14:07.040Z,"116 km SSW of Bengkulu, Indonesia",earthquake,6.41,1.809,0.074,59,reviewed,us,us
+2022-08-11T05:19:17.829Z,-3.4254,101.8322,79.103,4.3,mb,16,182,1.456,0.46,us,us6000ic5d,2022-10-21T23:20:26.040Z,"63 km NW of Bengkulu, Indonesia",earthquake,7.94,9.949,0.217,7,reviewed,us,us
+2022-08-07T02:28:25.440Z,-4.3081,102.1657,52.321,4.9,mb,65,70,0.79,0.6,us,us6000i8st,2026-08-26T00:45:27.301Z,"57 km S of Bengkulu, Indonesia",earthquake,6.28,5.555,0.082,49,reviewed,us,us
+2022-07-20T00:43:28.307Z,-4.1765,102.073,58.144,4.4,mb,49,70,0.899,0.65,us,us7000hrz6,2022-09-27T16:57:08.040Z,"46 km SSW of Bengkulu, Indonesia",earthquake,8.07,6.503,0.1,29,reviewed,us,us
+2022-07-19T23:46:50.701Z,-4.1438,102.1383,52,5.3,mww,161,26,0.843,0.69,us,us7000hrxy,2022-09-27T16:57:08.040Z,"southern Sumatra, Indonesia",earthquake,7.34,1.873,0.098,10,reviewed,us,us
+2022-06-28T23:24:57.240Z,-4.8951,102.8909,63.74,4.4,mb,40,94,0.535,0.58,us,us6000hz54,2022-09-03T21:03:27.040Z,"104 km SSW of Pagar Alam, Indonesia",earthquake,8.9,6.3,0.112,23,reviewed,us,us
+2022-06-18T11:22:18.692Z,-4.9018,103.0305,66.86,5.3,mww,136,46,0.542,0.54,us,us7000hic1,2022-08-28T03:18:23.040Z,"99 km SSW of Pagar Alam, Indonesia",earthquake,7.8,5.4,0.098,10,reviewed,us,us
+2022-06-10T16:44:07.688Z,-4.4498,102.805,65.93,4.4,mb,23,181,0.174,0.79,us,us7000hhki,2022-08-13T21:51:59.040Z,"67 km SW of Pagar Alam, Indonesia",earthquake,12.4,5.3,0.155,12,reviewed,us,us
+2022-06-02T07:11:54.122Z,-4.5835,102.6593,60.75,4.5,mb,43,159,0.369,0.43,us,us7000he9z,2022-08-06T22:13:16.040Z,"89 km SW of Pagar Alam, Indonesia",earthquake,8.3,6.4,0.111,25,reviewed,us,us
+2022-05-23T12:32:00.150Z,-4.7307,102.6334,58.6,4.9,mb,82,41,0.488,0.53,us,us6000hn9z,2022-08-02T19:50:43.040Z,"103 km SW of Pagar Alam, Indonesia",earthquake,5.3,5.7,0.061,86,reviewed,us,us
+2022-05-21T08:29:15.282Z,-4.698,102.6699,59.12,4.8,mb,71,90,0.44,0.71,us,us6000hmvl,2022-08-02T19:50:37.040Z,"98 km SW of Pagar Alam, Indonesia",earthquake,7.7,6.4,0.079,49,reviewed,us,us
+2022-05-17T23:53:24.535Z,-4.4891,102.732,61.08,4.4,mb,47,96,0.257,0.69,us,us6000hnc1,2022-07-24T02:39:41.040Z,"76 km SW of Pagar Alam, Indonesia",earthquake,8.7,4.5,0.112,23,reviewed,us,us
+2022-05-11T18:52:15.548Z,-2.77,103.2352,277.71,4.4,mb,76,51,1.468,0.98,us,us6000hkf4,2022-07-22T18:30:50.040Z,"71 km NE of Lubuklinggau, Indonesia",earthquake,5.9,5.5,0.071,57,reviewed,us,us
+2022-04-23T23:44:05.628Z,-2.6417,101.4213,88.38,4.6,mb,51,126,2.293,0.57,us,us6000hfyd,2022-07-05T03:39:52.040Z,"64 km S of Sungai Penuh, Indonesia",earthquake,8.8,7.8,0.098,31,reviewed,us,us
+2022-04-07T06:36:40.955Z,-3.9805,102.165,83.02,4.6,mb,,58,0.874,0.42,us,us7000h0b8,2022-06-11T20:21:09.040Z,"22 km SSW of Bengkulu, Indonesia",earthquake,6.7,4.8,0.082,44,reviewed,us,us
+2022-03-19T01:03:40.204Z,-3.314,102.171,98.76,4.5,mb,,98,1.301,0.72,us,us6000h5x3,2022-05-28T18:35:17.040Z,"42 km WNW of Curup, Indonesia",earthquake,6.7,6.8,0.124,23,reviewed,us,us
+2022-03-18T21:06:30.909Z,-3.6651,101.5566,33.53,4.2,mb,,181,1.557,0.57,us,us7000gwnu,2022-05-27T14:55:46.040Z,"80 km W of Bengkulu, Indonesia",earthquake,9.1,7.5,0.175,9,reviewed,us,us
+2022-03-18T14:46:08.710Z,-4.663,101.7353,26.27,4.4,mb,,61,1.253,0.66,us,us6000h5q4,2022-05-27T14:55:36.040Z,"112 km SSW of Bengkulu, Indonesia",earthquake,8.1,5.9,0.107,25,reviewed,us,us
+2022-03-13T11:32:31.397Z,-4.1284,103.106,117.86,4.5,mb,,89,0.275,0.66,us,us6000h464,2022-05-27T14:55:21.040Z,"19 km SW of Pagar Alam, Indonesia",earthquake,6.5,3.1,0.118,21,reviewed,us,us
+2022-02-19T09:32:40.360Z,-4.7589,102.177,62.58,4.3,mb,,117,0.871,0.55,us,us7000gm70,2022-05-04T13:38:35.040Z,"106 km S of Bengkulu, Indonesia",earthquake,4.7,7.5,0.105,29,reviewed,us,us
+2022-02-16T07:03:00.834Z,-3.6755,101.4584,47.48,4.1,mb,,202,1.641,0.52,us,us7000gmsp,2022-04-30T14:18:18.040Z,"90 km W of Bengkulu, Indonesia",earthquake,11.5,10.7,0.175,9,reviewed,us,us
+2022-02-09T21:09:58.850Z,-4.5998,102.6994,64.22,4.6,mb,,82,0.349,0.63,us,us7000gjh6,2022-04-19T17:39:21.040Z,"87 km SW of Pagar Alam, Indonesia",earthquake,7.8,5.4,0.085,41,reviewed,us,us
+2021-12-26T14:09:13.621Z,-4.5717,102.0135,41.43,4.6,mb,,177,0.962,0.51,us,us6000gfff,2022-03-05T23:10:42.040Z,"89 km SSW of Bengkulu, Indonesia",earthquake,8,7.5,0.093,38,reviewed,us,us
+2021-12-12T22:37:00.619Z,-4.184,101.317,35,4.6,mb,,58,1.643,0.67,us,us6000gbqz,2022-02-24T21:00:24.040Z,"113 km WSW of Bengkulu, Indonesia",earthquake,6.7,1.9,0.08,47,reviewed,us,us
+2021-11-26T14:33:53.655Z,-3.8198,101.3726,40.11,4.2,mb,,104,1.668,0.49,us,us6000g887,2022-02-05T23:03:43.040Z,"99 km W of Bengkulu, Indonesia",earthquake,4,9,0.175,10,reviewed,us,us
+2021-11-26T00:41:02.500Z,-3.1708,101.6916,88.82,4.6,mb,,184,1.728,0.88,us,us6000g87m,2022-02-05T23:03:41.040Z,"94 km NW of Bengkulu, Indonesia",earthquake,10.5,10,0.114,23,reviewed,us,us
+2021-11-21T18:20:53.742Z,-3.4199,101.4466,65.14,4.5,mb,,60,1.771,1.24,us,us7000fx1j,2022-01-29T22:55:58.040Z,"100 km WNW of Bengkulu, Indonesia",earthquake,7.4,6.5,0.121,20,reviewed,us,us
+2021-11-17T03:30:34.980Z,-3.5754,101.5892,59.84,5,mb,,69,1.57,0.93,us,us7000fuqy,2022-01-22T20:51:57.040Z,"79 km WNW of Bengkulu, Indonesia",earthquake,4.2,6.5,0.072,61,reviewed,us,us
+2021-11-16T04:10:06.400Z,-4.4371,101.7651,44.47,4.3,mb,,151,1.189,0.37,us,us7000fvi6,2022-01-22T20:52:09.040Z,"89 km SW of Bengkulu, Indonesia",earthquake,11.9,7.3,0.217,6,reviewed,us,us
+2021-11-01T06:19:37.522Z,-4.4267,102.0245,30.88,4.5,mb,,63,0.93,0.48,us,us7000fqgd,2022-01-14T17:58:49.040Z,"74 km SSW of Bengkulu, Indonesia",earthquake,6.6,4.2,0.081,45,reviewed,us,us
+2021-10-26T17:25:38.829Z,-3.3274,101.6916,44.82,4.3,mb,,159,1.626,0.8,us,us7000fp04,2022-01-08T17:43:03.040Z,"82 km NW of Bengkulu, Indonesia",earthquake,8,7.7,0.1,30,reviewed,us,us
+2021-10-23T23:34:25.776Z,-4.6852,101.9672,46.53,4.8,mb,,40,1.036,0.53,us,us6000fx3t,2022-01-08T17:42:11.040Z,"103 km SSW of Bengkulu, Indonesia",earthquake,7.9,5.4,0.052,116,reviewed,us,us
+2021-10-15T23:17:27.891Z,-4.9203,102.9791,59.39,5,mb,,50,0.556,0.77,us,us6000fv2g,2021-12-25T22:58:36.040Z,"103 km SSW of Pagar Alam, Indonesia",earthquake,6.7,5.9,0.066,73,reviewed,us,us
+2021-10-11T22:17:46.474Z,-3.1266,102.2585,114.01,4,mb,,163,1.409,0.84,us,us6000fttx,2021-12-18T19:58:55.040Z,"47 km NW of Curup, Indonesia",earthquake,13.3,11.2,0.164,11,reviewed,us,us
+2021-10-04T06:20:11.557Z,-2.3568,103.7389,10,4.4,mb,,99,1.101,0.56,us,us6000fsz9,2021-12-10T21:14:21.040Z,"78 km SE of Bejubang Dua, Indonesia",earthquake,4.4,1.9,0.162,11,reviewed,us,us
+2021-09-10T01:42:22.093Z,-4.506,101.7368,39.27,4.4,mb,,189,1.223,0.55,us,us7000f9vv,2021-11-23T15:08:38.040Z,"97 km SW of Bengkulu, Indonesia",earthquake,10.2,8.7,0.17,12,reviewed,us,us
+2021-09-02T14:15:56.336Z,-4.742,102.5258,51.35,4.6,mb,,96,0.572,0.56,us,us7000f73x,2021-11-06T20:28:28.040Z,"108 km SSE of Bengkulu, Indonesia",earthquake,7.9,6.7,0.094,34,reviewed,us,us
+2021-08-14T18:41:21.747Z,-4.4071,102.5646,61.49,4.9,mb,,58,0.392,0.87,us,us6000f69y,2021-10-29T14:46:13.040Z,"74 km SSE of Bengkulu, Indonesia",earthquake,7.2,5.1,0.061,90,reviewed,us,us
+2021-07-17T09:35:45.753Z,-4.0686,101.1317,35,4.1,mb,,191,1.842,0.48,us,us6000ey0z,2021-09-25T21:07:57.040Z,"129 km WSW of Bengkulu, Indonesia",earthquake,7,2,0.185,9,reviewed,us,us
+2021-07-14T10:13:47.918Z,-4.4074,101.5733,31.28,4.5,mb,,177,1.379,0.27,us,us7000eluq,2021-09-17T22:50:25.040Z,"102 km SW of Bengkulu, Indonesia",earthquake,7.7,7,0.096,37,reviewed,us,us
+2021-07-07T23:23:47.187Z,-4.3721,102.306,53.37,4.2,mb,,195,0.648,1.34,us,us7000eljx,2021-09-10T20:08:31.040Z,"63 km S of Bengkulu, Indonesia",earthquake,9.2,7.3,0.216,6,reviewed,us,us
+2021-07-03T13:09:46.425Z,-4.1986,102.4166,56.1,5.1,mww,,52,0.561,1.08,us,us7000eigl,2025-12-22T18:01:11.586Z,"47 km SSE of Bengkulu, Indonesia",earthquake,6.7,4.5,0.098,10,reviewed,us,us
+2021-06-27T15:56:12.192Z,-2.8938,101.0849,40.3,5.1,mb,,55,2.368,0.62,us,us6000eq9y,2021-09-09T22:05:24.040Z,"98 km SSW of Sungai Penuh, Indonesia",earthquake,5.9,4.4,0.055,108,reviewed,us,us
+2021-06-19T21:12:15.554Z,-4.56,102.6323,56.2,5.2,mb,,27,0.378,0.57,us,us7000eehm,2021-08-27T18:57:39.040Z,"90 km SW of Pagar Alam, Indonesia",earthquake,6.6,4.5,0.043,176,reviewed,us,us
+2021-06-17T15:07:02.963Z,-4.3081,102.1361,51.36,4.1,mb,,185,0.819,0.93,us,us7000ef8t,2021-08-26T21:59:30.040Z,"57 km SSW of Bengkulu, Indonesia",earthquake,7.9,5.1,0.166,12,reviewed,us,us
+2021-06-15T14:16:14.774Z,-4.2753,102.4086,61.49,5.2,mb,,48,0.552,0.66,us,us7000ed89,2021-08-26T21:59:23.040Z,"54 km SSE of Bengkulu, Indonesia",earthquake,5.2,5.4,0.059,100,reviewed,us,us
+2021-06-10T10:12:47.163Z,-4.8293,102.9678,59.31,5.1,mb,,54,0.465,0.83,us,us7000ebnu,2021-08-24T21:33:43.040Z,"94 km SSW of Pagar Alam, Indonesia",earthquake,6.7,3.1,0.057,102,reviewed,us,us
+2021-05-24T12:48:36.821Z,-4.2185,101.9758,53.13,4.3,mb,,190,0.987,0.47,us,us6000efi8,2021-07-31T22:09:15.040Z,"56 km SW of Bengkulu, Indonesia",earthquake,5.4,9.8,0.216,7,reviewed,us,us
+2021-05-08T11:29:31.678Z,-4.136,102.4892,79.19,4.4,mb,,122,0.515,0.68,us,us7000e1be,2021-07-23T18:08:21.040Z,"44 km SE of Bengkulu, Indonesia",earthquake,8.1,3.5,0.117,22,reviewed,us,us
+2021-04-23T17:06:41.113Z,-4.2804,102.1768,60.92,4.4,mb,,110,0.78,0.83,us,us6000e42z,2021-07-07T18:34:00.040Z,"53 km S of Bengkulu, Indonesia",earthquake,7.7,6.8,0.098,33,reviewed,us,us
+2021-04-21T20:12:14.092Z,-4.5401,103.0488,66.18,4.2,mb,,185,0.201,0.34,us,us7000dxx7,2021-07-03T16:49:58.040Z,"61 km SSW of Pagar Alam, Indonesia",earthquake,9.6,4.3,0.166,10,reviewed,us,us
+2021-04-21T14:32:31.382Z,-3.7914,102.354,106.17,4.3,mb,,118,0.824,0.77,us,us7000dxwv,2021-07-03T16:49:55.040Z,"9 km E of Bengkulu, Indonesia",earthquake,9.6,6.8,0.16,13,reviewed,us,us
+2021-04-13T05:53:17.578Z,-4.9058,103.8112,40.52,4.4,mb,,122,1.01,1.24,us,us6000e158,2021-06-19T21:25:20.040Z,"94 km SSW of Baturaja, Indonesia",earthquake,7.6,7.5,0.144,14,reviewed,us,us
+2021-03-29T04:13:18.616Z,-4.5491,102.6262,59.62,5.2,mb,,59,0.378,0.84,us,us6000dxb7,2025-12-22T18:55:16.230Z,"90 km SW of Pagar Alam, Indonesia",earthquake,7.2,5.2,0.056,106,reviewed,us,us
+2021-03-05T18:56:20.255Z,-3.5477,101.6511,46.08,4.6,mb,,86,1.531,0.9,us,us7000dg4m,2021-05-21T19:46:55.040Z,"73 km WNW of Bengkulu, Indonesia",earthquake,3.8,7.2,0.082,49,reviewed,us,us
+2021-03-03T10:34:29.526Z,-4.7134,103.7169,148.69,4.6,mb,,139,0.835,0.88,us,us7000df43,2021-05-13T22:42:02.040Z,"81 km SW of Baturaja, Indonesia",earthquake,8.9,7,0.095,33,reviewed,us,us
+2021-03-01T00:13:35.344Z,-4.4913,102.3056,57.26,4.3,mb,,124,0.661,0.92,us,us7000dfzr,2021-05-13T22:38:30.040Z,"76 km S of Bengkulu, Indonesia",earthquake,9.4,7.5,0.148,13,reviewed,us,us
+2021-02-28T23:52:34.115Z,-2.6399,102.1121,169.67,4.5,mb,,35,1.905,0.67,us,us7000dfjt,2021-05-13T22:38:29.040Z,"102 km NNW of Curup, Indonesia",earthquake,5.8,6.6,0.078,49,reviewed,us,us
+2021-02-21T21:10:44.275Z,-4.3756,102.1377,47.83,4.9,mb,,97,0.815,0.7,us,us6000djy5,2021-05-04T14:15:59.040Z,"65 km SSW of Bengkulu, Indonesia",earthquake,3.2,7.2,0.071,62,reviewed,us,us
+2021-02-18T10:43:09.124Z,-4.3303,101.6424,43.3,4.6,mb,,195,1.309,0.38,us,us6000dkpe,2021-04-23T21:04:54.040Z,"90 km SW of Bengkulu, Indonesia",earthquake,11.6,6.2,0.146,14,reviewed,us,us
+2021-02-05T09:07:57.904Z,-4.4442,102.2095,52.28,4.7,mb,,58,0.748,0.65,us,us6000deml,2021-04-22T21:50:19.040Z,"71 km S of Bengkulu, Indonesia",earthquake,6.7,5.3,0.076,53,reviewed,us,us
+2021-01-30T10:52:31.473Z,-4.5295,102.5048,54.9,4.9,mww,,31,0.479,0.57,us,us6000dd7l,2025-12-22T17:59:54.792Z,"84 km SSE of Bengkulu, Indonesia",earthquake,6.7,4.5,0.086,13,reviewed,us,us
+2021-01-24T13:03:29.349Z,-4.4396,102.533,54.96,5.1,mb,,84,0.428,0.56,us,us7000d2wn,2021-04-13T17:07:24.040Z,"76 km SSE of Bengkulu, Indonesia",earthquake,6.9,4.9,0.067,71,reviewed,us,us
+2021-01-13T06:18:22.769Z,-4.2223,102.0942,37.21,4.6,mb,,99,0.87,0.52,us,us6000d7z0,2021-03-20T21:25:03.040Z,"50 km SSW of Bengkulu, Indonesia",earthquake,8.4,6.8,0.119,21,reviewed,us,us
+2021-01-06T17:28:35.120Z,-4.3366,102.6881,58.04,5.5,mww,,27,0.267,1.02,us,us6000d672,2025-12-22T18:47:47.112Z,"70 km WSW of Pagar Alam, Indonesia",earthquake,6.1,3.4,0.078,16,reviewed,us,us
+2020-12-23T22:27:52.790Z,-4.4769,101.0465,10,4.3,mb,,201,1.907,0.53,us,us6000d5s9,2021-03-06T23:18:04.040Z,"154 km WSW of Bengkulu, Indonesia",earthquake,9.1,1.9,0.177,9,reviewed,us,us
+2020-12-23T22:19:53.350Z,-4.4368,101.0761,10,5.2,mb,,39,1.875,0.63,us,us6000d2c8,2021-03-06T23:18:03.040Z,"149 km WSW of Bengkulu, Indonesia",earthquake,6.5,1.8,0.064,82,reviewed,us,us
+2020-12-22T14:00:31.352Z,-4.5288,101.0519,10,4.5,mb,,147,1.905,0.51,us,us6000d1w7,2021-02-27T23:23:37.040Z,"156 km WSW of Bengkulu, Indonesia",earthquake,9.8,1.9,0.128,19,reviewed,us,us
+2020-12-17T02:17:55.618Z,-3.6154,102.5672,10,4.3,mb,,68,0.835,0.76,us,us6000d1ut,2021-02-27T23:23:30.040Z,"16 km SSE of Curup, Indonesia",earthquake,6.9,1.9,0.238,5,reviewed,us,us
+2020-12-14T08:12:38.184Z,-3.9121,102.0026,53.36,4.5,mb,,162,1.049,0.69,us,us7000cs3r,2021-02-20T16:12:39.040Z,"southern Sumatra, Indonesia",earthquake,9.9,8,0.156,12,reviewed,us,us
+2020-12-09T04:41:22.726Z,-3.3898,103.6835,306.97,4.2,mb,,105,1.207,0.73,us,us7000cqzn,2021-02-20T16:11:54.040Z,"46 km NNE of Lahat, Indonesia",earthquake,8.3,7.6,0.112,22,reviewed,us,us
+2020-12-04T21:52:55.545Z,-4.3819,102.144,42.46,4.3,mb,,181,0.809,1.08,us,us7000cp7y,2021-02-12T22:40:37.040Z,"65 km SSW of Bengkulu, Indonesia",earthquake,8.2,6.9,0.138,15,reviewed,us,us
+2020-11-26T18:32:59.028Z,-3.833,101.6833,38.67,4.4,mb,,208,1.373,0.26,us,us7000cl7a,2021-02-06T18:29:16.040Z,"64 km W of Bengkulu, Indonesia",earthquake,8.6,11.1,0.24,5,reviewed,us,us
+2020-11-26T16:05:03.027Z,-3.4918,101.1588,38.25,4.3,mb,,206,1.989,0.63,us,us7000cl77,2021-02-06T18:29:16.040Z,"127 km WNW of Bengkulu, Indonesia",earthquake,7.2,15,0.201,8,reviewed,us,us
+2020-11-23T18:57:07.011Z,-4.1499,102.6756,82.23,4.2,mb,,148,0.349,0.71,us,us7000ck3e,2021-02-03T17:49:07.040Z,"59 km SE of Bengkulu, Indonesia",earthquake,13.8,5.2,0.141,14,reviewed,us,us
+2020-11-21T16:58:37.200Z,-4.2943,102.1241,46.23,4.9,mb,,65,0.831,0.83,us,us6000cr97,2021-02-03T17:50:56.040Z,"56 km SSW of Bengkulu, Indonesia",earthquake,6.2,2.7,0.07,65,reviewed,us,us
+2020-11-20T17:14:34.209Z,-3.7802,101.4312,35.79,4.3,mb,,159,1.626,0.94,us,us6000cs1a,2021-02-03T17:50:56.040Z,"92 km W of Bengkulu, Indonesia",earthquake,9.8,7.7,0.129,20,reviewed,us,us
+2020-11-18T11:37:54.981Z,-4.7116,102.8644,84.1,4.7,mb,,70,0.36,0.8,us,us6000cpsh,2021-02-03T17:50:55.040Z,"86 km SSW of Pagar Alam, Indonesia",earthquake,8.1,4,0.074,55,reviewed,us,us
+2020-11-16T23:24:39.615Z,-4.7595,102.8238,58.24,4.4,mb,,132,0.417,0.47,us,us6000cqf9,2021-01-27T17:28:24.040Z,"93 km SSW of Pagar Alam, Indonesia",earthquake,7.2,6,0.12,20,reviewed,us,us
+2020-11-02T08:10:08.803Z,-3.9159,101.7149,10,4.6,mb,,168,1.314,0.61,us,us7000cbdw,2021-01-18T23:02:00.040Z,"62 km WSW of Bengkulu, Indonesia",earthquake,10.2,1.9,0.129,18,reviewed,us,us
+2020-10-17T23:26:56.280Z,-4.4845,102.6998,62.9,4.3,mb,,138,0.283,0.59,us,us6000cbca,2020-12-29T23:07:33.040Z,"79 km SW of Pagar Alam, Indonesia",earthquake,7.5,5.7,0.122,19,reviewed,us,us
+2020-10-10T10:43:04.628Z,-4.6967,102.6442,53.68,4.8,mb,,90,0.456,1.03,us,us6000c7ak,2020-12-19T17:22:43.040Z,"99 km SW of Pagar Alam, Indonesia",earthquake,5.7,5.3,0.076,54,reviewed,us,us
+2020-10-08T16:07:51.962Z,-3.2357,101.7964,67.3,4.6,mb,,40,1.608,0.8,us,us6000c81d,2020-12-19T17:22:51.040Z,"81 km NW of Bengkulu, Indonesia",earthquake,7.3,5.9,0.083,51,reviewed,us,us
+2020-10-01T10:49:08.970Z,-2.4959,102.1105,148.65,4.4,mb,,130,2.035,0.85,us,us6000c6gp,2020-12-12T22:28:45.040Z,"93 km ESE of Sungai Penuh, Indonesia",earthquake,10.7,7.7,0.155,12,reviewed,us,us
+2020-09-28T01:17:34.701Z,-3.2804,101.555,55.73,4.1,mb,,127,1.762,0.84,us,us6000c4q9,2020-12-05T21:03:10.040Z,"97 km NW of Bengkulu, Indonesia",earthquake,12.2,5.5,0.185,8,reviewed,us,us
+2020-09-03T16:02:55.155Z,-4.4773,102.5889,54.02,5.3,mb,,34,0.383,0.85,us,us7000bh8s,2020-11-17T19:44:27.040Z,"83 km SSE of Bengkulu, Indonesia",earthquake,6.8,4.1,0.047,152,reviewed,us,us
+2020-08-29T05:35:41.698Z,-4.3469,101.039,10.5,4.9,mww,,92,1.911,0.58,us,us7000beq6,2025-12-22T17:58:31.924Z,"148 km WSW of Bengkulu, Indonesia",earthquake,7.2,4.6,0.093,11,reviewed,us,us
+2020-08-26T02:37:04.003Z,-4.7494,103.2838,67.47,4.4,mb,,181,0.506,0.52,us,us7000bd2d,2020-11-07T18:48:28.040Z,"80 km S of Pagar Alam, Indonesia",earthquake,8.3,4.8,0.112,23,reviewed,us,us
+2020-08-26T01:36:23.113Z,-4.3358,101.1052,4.22,4.3,mb,,111,1.845,0.58,us,us7000bftc,2020-11-07T18:48:44.040Z,"southern Sumatra, Indonesia",earthquake,4.8,5.2,0.153,12,reviewed,us,us
+2020-08-22T07:21:46.282Z,-2.868,102.1689,121.35,4.4,mb,,75,1.677,0.81,us,us7000be8w,2020-10-31T19:06:34.040Z,"77 km NNW of Curup, Indonesia",earthquake,10.1,7.4,0.134,16,reviewed,us,us
+2020-08-21T19:01:01.629Z,-4.2702,101.0439,18.03,4.3,mb,,133,1.908,0.67,us,us7000bdru,2020-10-31T19:06:33.040Z,"145 km WSW of Bengkulu, Indonesia",earthquake,4.8,4.7,0.097,30,reviewed,us,us
+2020-08-19T01:37:58.568Z,-4.2866,101.1362,10,4.6,mb,,133,1.815,0.7,us,us6000bgxc,2020-10-31T19:06:07.040Z,"136 km WSW of Bengkulu, Indonesia",earthquake,7,1.6,0.09,37,reviewed,us,us
+2020-08-18T22:29:24.731Z,-4.2069,101.2411,26,6.9,mww,,25,1.716,0.81,us,us6000bgvu,2025-12-22T18:40:43.181Z,"122 km WSW of Bengkulu, Indonesia",earthquake,6.6,1.8,0.033,86,reviewed,us,us
+2020-08-18T22:23:59.497Z,-4.3217,101.1347,22,6.8,mww,,34,1.816,0.91,us,us6000bgvl,2025-12-22T18:40:42.344Z,"138 km WSW of Bengkulu, Indonesia",earthquake,7.3,1.8,0.063,24,reviewed,us,us
+2020-08-13T19:03:44.310Z,-2.9918,103.4033,291.06,4.2,mb,,108,1.297,0.67,us,us6000bh5p,2020-10-24T20:09:06.040Z,"68 km ENE of Lubuklinggau, Indonesia",earthquake,11,3.8,0.102,27,reviewed,us,us
+2020-08-07T17:49:46.804Z,-4.4168,102.8282,64.46,4.2,mb,,158,0.138,0.7,us,us6000be01,2020-10-21T22:04:12.040Z,"63 km SW of Pagar Alam, Indonesia",earthquake,8.9,3,0.11,23,reviewed,us,us
+2020-08-04T07:45:16.482Z,-4.5781,103.3882,107.03,4.3,mb,,165,0.482,0.67,us,us6000bby8,2020-10-10T17:11:20.040Z,"63 km SSE of Pagar Alam, Indonesia",earthquake,10.6,6.3,0.168,10,reviewed,us,us
+2020-08-02T04:35:03.407Z,-4.5387,102.6997,54.26,4.9,mb,,88,0.31,0.97,us,us6000b89d,2020-10-10T17:11:09.040Z,"83 km SW of Pagar Alam, Indonesia",earthquake,7.3,4.4,0.081,48,reviewed,us,us
+2020-07-30T19:43:26.401Z,-2.7362,101.3839,157.17,4.4,mb,,120,2.25,0.75,us,us6000b9qp,2020-10-10T17:11:16.040Z,"75 km S of Sungai Penuh, Indonesia",earthquake,5.5,8.6,0.143,14,reviewed,us,us
+2020-07-27T12:20:08.457Z,-3.5409,102.6856,39.42,4.1,mb,,123,0.857,0.81,us,us6000b6vt,2020-10-03T17:32:34.040Z,"19 km ESE of Curup, Indonesia",earthquake,7.6,9.6,0.214,6,reviewed,us,us
+2020-07-19T14:01:28.464Z,-3.2279,101.6886,49.27,4.1,mb,,186,1.692,0.43,us,us6000b3ga,2020-09-26T16:58:25.040Z,"90 km NW of Bengkulu, Indonesia",earthquake,15.8,12.5,0.198,7,reviewed,us,us
+2020-07-16T21:44:27.665Z,-3.7256,101.7398,46.75,4.4,mb,,181,1.367,0.59,us,us6000b2qs,2020-09-26T16:58:23.040Z,"58 km W of Bengkulu, Indonesia",earthquake,15,10.3,0.202,7,reviewed,us,us
+2020-07-16T14:47:30.589Z,-4.3959,101.9318,38.64,4.3,mb,,196,1.021,0.67,us,us6000b2qk,2020-09-26T16:58:23.040Z,"75 km SSW of Bengkulu, Indonesia",earthquake,9.9,9.3,0.168,10,reviewed,us,us
+2020-07-15T17:08:32.597Z,-4.5236,101.8629,35,4.1,mb,,199,1.101,1.23,us,us7000at7e,2020-09-26T16:58:46.040Z,"91 km SSW of Bengkulu, Indonesia",earthquake,8.9,2,0.234,5,reviewed,us,us
+2020-07-11T20:54:32.745Z,-4.7265,102.7487,61.37,4.6,mb,,98,0.418,0.78,us,us7000am1i,2020-09-19T20:58:09.040Z,"95 km SW of Pagar Alam, Indonesia",earthquake,6.5,4.6,0.078,49,reviewed,us,us
+2020-07-09T20:40:21.140Z,-3.5504,101.8303,71.17,4,mb,,193,1.381,0.51,us,us7000apiu,2020-09-19T20:58:26.040Z,"55 km WNW of Bengkulu, Indonesia",earthquake,10.8,7.5,0.173,9,reviewed,us,us
+2020-06-19T05:34:47.342Z,-4.6264,103.3017,137.53,4.3,mb,,131,0.434,0.32,us,us7000aba0,2020-08-30T00:01:15.040Z,"66 km S of Pagar Alam, Indonesia",earthquake,7.3,5.3,0.168,10,reviewed,us,us
+2020-06-10T04:35:18.804Z,-2.5751,101.152,41.7,5.1,mww,,40,2.527,0.86,us,us6000a93q,2025-12-22T18:36:05.816Z,"63 km SSW of Sungai Penuh, Indonesia",earthquake,7.1,4.4,0.093,11,reviewed,us,us
+2020-06-07T15:52:26.927Z,-4.253,101.8177,42.01,4.4,mb,,185,1.139,0.82,us,us6000aaqs,2020-08-18T17:59:02.040Z,"70 km SW of Bengkulu, Indonesia",earthquake,6.8,7.4,0.12,20,reviewed,us,us
+2020-05-30T02:00:25.277Z,-3.9836,101.1838,19.13,4.3,mb,,201,1.806,0.58,us,us6000a6gi,2020-08-15T20:19:50.040Z,"121 km W of Bengkulu, Indonesia",earthquake,12.1,7.8,0.2,7,reviewed,us,us
+2020-05-19T01:06:40.374Z,-4.6611,103.5046,59.44,4.7,mb,,88,0.623,0.22,us,us6000a014,2020-08-02T00:28:30.040Z,"75 km SSE of Pagar Alam, Indonesia",earthquake,7,6.8,0.147,14,reviewed,us,us
+2020-04-29T08:17:48.298Z,-4.4942,102.5006,50.92,4.8,mb,,95,0.472,0.67,us,us60009ejp,2020-07-18T21:57:03.040Z,"81 km SSE of Bengkulu, Indonesia",earthquake,7.6,5.7,0.081,47,reviewed,us,us
+2020-04-13T07:07:14.024Z,-4.5148,102.3931,35,4.4,mb,,189,0.581,0.73,us,us700090gy,2020-06-30T14:03:16.040Z,"80 km S of Bengkulu, Indonesia",earthquake,7.6,2,0.179,9,reviewed,us,us
+2020-03-26T19:49:10.679Z,-4.6344,101.9548,35,4.3,mb,,196,1.034,0.67,us,us70008jdj,2020-06-13T18:44:34.040Z,"98 km SSW of Bengkulu, Indonesia",earthquake,7.4,2,0.177,9,reviewed,us,us
+2020-02-28T14:02:55.010Z,-3.9512,103.1177,93.99,5.1,mww,,28,0.437,0.77,us,us6000863e,2025-12-22T18:30:13.358Z,"16 km WNW of Pagar Alam, Indonesia",earthquake,8.5,4.2,0.078,16,reviewed,us,us
+2020-02-14T01:47:58.312Z,-4.4505,102.8111,62.89,4.7,mb,,103,0.169,1.04,us,us70007pt0,2020-05-02T22:09:47.040Z,"67 km SW of Pagar Alam, Indonesia",earthquake,9.9,3,0.099,31,reviewed,us,us
+2020-02-01T09:09:31.500Z,-2.9219,101.0474,62.54,5,mb,,177,2.38,0.66,us,us60007m22,2020-04-18T22:10:09.040Z,"103 km SSW of Sungai Penuh, Indonesia",earthquake,6.5,7.6,0.079,51,reviewed,us,us
+2020-01-27T08:01:01.555Z,-3.7715,101.1315,35,4,mb,,206,1.911,0.65,us,us70007k1k,2020-04-11T18:21:15.040Z,"126 km W of Bengkulu, Indonesia",earthquake,10.1,2,0.164,10,reviewed,us,us
+2020-01-17T01:34:44.344Z,-4.9258,102.7843,52.78,4.6,mb,,94,0.587,0.72,us,us700071en,2020-04-08T19:40:15.040Z,"112 km SSW of Pagar Alam, Indonesia",earthquake,6.4,5.4,0.107,26,reviewed,us,us
+2020-01-12T08:18:28.592Z,-3.3391,102.4507,194.71,4,mb,,176,2.286,0.59,us,us60007esg,2020-04-02T21:27:31.040Z,"16 km NNW of Curup, Indonesia",earthquake,10,8.8,0.172,9,reviewed,us,us
+2019-12-22T18:19:19.276Z,-4.2173,102.1178,73.43,4.2,mb,,107,0.847,0.89,us,us70006x2g,2020-03-07T17:48:04.040Z,"48 km SSW of Bengkulu, Indonesia",earthquake,9,9.6,0.186,8,reviewed,us,us
+2019-11-30T23:40:18.785Z,-4.5951,102.2283,42.56,4.7,mb,,86,2.984,0.87,us,us70006ew4,2020-02-19T18:58:25.040Z,"87 km S of Bengkulu, Indonesia",earthquake,8,3.6,0.086,41,reviewed,us,us
+2019-11-15T07:06:54.169Z,-4.4498,101.777,47.98,4.8,mb,,57,1.178,0.97,us,us60006bw0,2020-02-07T20:21:24.040Z,"89 km SW of Bengkulu, Indonesia",earthquake,6.4,5.4,0.086,42,reviewed,us,us
+2019-11-13T00:10:53.973Z,-4.5226,102.276,31.85,4.3,mb,,200,0.696,0.94,us,us70006aiv,2020-02-07T20:20:28.040Z,"79 km S of Bengkulu, Indonesia",earthquake,10.7,3.5,0.178,9,reviewed,us,us
+2019-11-09T03:15:15.123Z,-2.9211,101.5134,35,4.4,mb,,126,2.028,1.07,us,us60006c27,2020-02-01T23:22:03.040Z,"96 km S of Sungai Penuh, Indonesia",earthquake,6.3,2,0.135,16,reviewed,us,us
+2019-11-03T01:09:11.715Z,-2.6317,102.029,153.79,4.3,mb,,177,3.1,0.86,us,us60006anm,2020-01-18T20:00:45.040Z,"95 km SE of Sungai Penuh, Indonesia",earthquake,14.9,5.2,0.177,9,reviewed,us,us
+2019-10-30T22:26:33.286Z,-4.4252,101.1106,10,4.4,mb,,120,1.84,0.32,us,us700061dd,2020-01-18T20:00:47.040Z,"145 km WSW of Bengkulu, Indonesia",earthquake,7.4,1.9,0.127,18,reviewed,us,us
+2019-10-29T18:13:44.802Z,-2.6782,102.3091,163.21,4.3,mb,,136,1.791,0.65,us,us7000642i,2020-01-18T20:00:59.040Z,"90 km NNW of Curup, Indonesia",earthquake,7.6,7.5,0.116,22,reviewed,us,us
+2019-10-15T05:35:51.765Z,-4.4855,101.135,10,4.3,mb,,189,1.819,0.32,us,us70005xq6,2020-01-03T16:09:16.040Z,"146 km WSW of Bengkulu, Indonesia",earthquake,10.4,1.4,0.148,13,reviewed,us,us
+2019-10-15T03:00:14.735Z,-4.4307,101.1328,10,5.1,mb,,81,1.818,0.91,us,us70005u8l,2020-01-03T16:09:15.040Z,"143 km WSW of Bengkulu, Indonesia",earthquake,7,1.8,0.065,78,reviewed,us,us
+2019-10-14T22:34:13.106Z,-4.516,101.126,10,4.7,mb,,182,1.83,0.98,us,us70005x6u,2019-12-28T20:46:23.040Z,"149 km WSW of Bengkulu, Indonesia",earthquake,9.3,1.9,0.104,28,reviewed,us,us
+2019-10-14T22:23:54.247Z,-4.482,101.1948,19,5.9,mww,,33,1.759,0.77,us,us70005u76,2025-12-22T18:18:29.411Z,"140 km WSW of Bengkulu, Indonesia",earthquake,6,1.8,0.073,18,reviewed,us,us
+2019-10-07T22:50:40.509Z,-3.6008,102.1721,78.41,4.4,mb,,183,1.086,1.25,us,us70005rsy,2019-12-27T15:51:11.040Z,"24 km NNW of Bengkulu, Indonesia",earthquake,5,10.2,0.148,13,reviewed,us,us
+2019-08-17T13:54:44.893Z,-3.4806,101.5874,58.51,4.9,mb,,170,1.62,1.16,us,us600056fa,2019-11-02T15:26:11.040Z,"83 km WNW of Bengkulu, Indonesia",earthquake,9.8,8.1,0.083,45,reviewed,us,us
+2019-08-13T18:38:38.029Z,-3.0402,101.3029,46.52,5.2,mb,,101,2.107,0.8,us,us600054mx,2019-11-02T15:26:04.040Z,"109 km S of Sungai Penuh, Indonesia",earthquake,7.5,5.3,0.06,91,reviewed,us,us
+2019-07-21T20:24:39.900Z,-4.3167,102.7088,64.76,4.5,mb,,170,0.25,0.68,us,us70004q6e,2019-10-04T16:37:33.040Z,"67 km WSW of Pagar Alam, Indonesia",earthquake,16,8.3,0.121,20,reviewed,us,us
+2019-07-12T18:18:34.627Z,-3.2187,101.2221,43.48,4.4,mb,,195,2.068,0.46,us,us70004qix,2019-09-28T20:01:30.040Z,"129 km S of Sungai Penuh, Indonesia",earthquake,11.1,11.7,0.179,9,reviewed,us,us
+2019-07-09T22:54:26.083Z,-3.9893,101.6838,37.61,4.4,mb,,142,1.321,0.72,us,us70004gee,2019-09-28T20:01:05.040Z,"67 km WSW of Bengkulu, Indonesia",earthquake,6.1,8.1,0.117,21,reviewed,us,us
+2019-07-06T16:26:08.415Z,-4.5346,102.1262,52.12,4.2,mb,,197,0.845,1.16,us,us70004lke,2019-09-26T14:31:07.040Z,"82 km S of Bengkulu, Indonesia",earthquake,10.5,9.5,0.141,14,reviewed,us,us
+2019-07-06T12:30:20.599Z,-3.8843,101.4986,45.9,4.1,mb,,197,1.528,0.26,us,us70004lk1,2019-09-26T14:31:07.040Z,"85 km W of Bengkulu, Indonesia",earthquake,11.1,5.1,0.151,12,reviewed,us,us
+2019-06-25T22:26:43.675Z,-4.7667,103.0806,69.02,4.6,mb,,115,0.422,0.75,us,us700044yd,2019-09-14T16:08:08.040Z,"southern Sumatra, Indonesia",earthquake,7.8,5.7,0.084,42,reviewed,us,us
+2019-06-21T20:15:52.006Z,-2.675,102.2365,168.62,4.2,mb,,153,1.821,1.16,us,us700046s9,2019-09-11T15:19:27.040Z,"93 km NNW of Curup, Indonesia",earthquake,9.4,8.8,0.137,16,reviewed,us,us
+2019-05-28T03:38:58.960Z,-3.6908,101.3647,35,4.5,mb,,119,1.72,0.45,us,us70003waw,2019-08-24T21:17:27.040Z,"100 km W of Bengkulu, Indonesia",earthquake,7.1,2,0.135,16,reviewed,us,us
+2019-04-27T13:04:26.524Z,-4.2655,102.143,57.42,5,mb,,62,0.815,0.95,us,us70003cyd,2019-07-13T18:42:43.040Z,"53 km SSW of Bengkulu, Indonesia",earthquake,8,5.7,0.071,63,reviewed,us,us
+2019-04-22T07:05:04.052Z,-4.0884,103.6413,10,4.5,mb,,107,0.735,0.6,us,us70003flc,2019-06-26T20:55:12.040Z,"24 km SW of Tanjungagung, Indonesia",earthquake,7.9,1.8,0.181,9,reviewed,us,us
+2019-04-18T20:53:04.678Z,-4.7493,102.224,31.76,4.4,mb,,173,0.825,0.95,us,us700038wr,2019-06-26T20:54:52.040Z,"105 km S of Bengkulu, Indonesia",earthquake,4.5,6.3,0.123,19,reviewed,us,us
+2019-03-23T08:02:14.735Z,-4.638,102.3409,15.44,4.9,mb,,91,0.672,1.22,us,us1000jklj,2019-06-06T18:54:18.040Z,"92 km S of Bengkulu, Indonesia",earthquake,2.8,5,0.104,29,reviewed,us,us
+2019-03-16T22:29:29.705Z,-3.115,101.9737,87.29,5.1,mww,,21,1.578,1.05,us,us1000jh81,2025-12-22T18:06:22.337Z,"72 km WNW of Curup, Indonesia",earthquake,6.6,4.1,0.061,26,reviewed,us,us
+2019-02-25T06:39:12.190Z,-3.0705,102.9213,211.63,4.1,mb,,97,1.281,0.8,us,us1000jbvc,2019-05-11T17:40:36.040Z,"25 km NNE of Lubuklinggau, Indonesia",earthquake,10.6,6.1,0.114,21,reviewed,us,us
+2019-02-16T01:27:11.490Z,-4.5147,101.9873,35,4.7,mb,,163,0.977,0.86,us,us2000jine,2019-05-01T22:00:49.040Z,"84 km SSW of Bengkulu, Indonesia",earthquake,8.1,2,0.1,30,reviewed,us,us
+2019-02-10T14:17:20.730Z,-4.6728,101.4624,10,4.6,mb,,195,1.52,0.77,us,us2000jfyz,2019-04-25T15:32:04.040Z,"131 km SW of Bengkulu, Indonesia",earthquake,9.8,2,0.117,22,reviewed,us,us
+2019-02-10T14:08:58.610Z,-4.5666,101.5612,35,4.6,mb,,188,1.405,0.56,us,us2000jfyn,2019-04-25T15:32:04.040Z,"115 km SW of Bengkulu, Indonesia",earthquake,7,1.8,0.097,32,reviewed,us,us
+2019-01-17T08:40:51.680Z,-2.3505,101.9054,151.62,4.3,mb,,132,2.255,0.63,us,us2000jbvn,2019-04-05T21:41:03.040Z,"65 km ESE of Sungai Penuh, Indonesia",earthquake,10.5,5,0.16,11,reviewed,us,us
+2019-01-11T19:05:29.180Z,-3.3932,101.2762,39,5.4,mww,,14,1.931,0.92,us,us2000j337,2025-12-22T18:01:33.256Z,"118 km WNW of Bengkulu, Indonesia",earthquake,6.2,1.9,0.073,18,reviewed,us,us
+2019-01-06T20:19:29.840Z,-2.8252,102.887,236.61,4.1,mb,,130,1.526,1.34,us,us2000j7wn,2019-03-08T17:50:22.040Z,"51 km N of Lubuklinggau, Indonesia",earthquake,6.4,9.7,0.135,15,reviewed,us,us
+2018-12-30T08:39:12.450Z,-2.677,102.349,166,5.7,mww,,18,1.778,0.9,us,us2000iz50,2022-05-03T19:43:11.333Z,"88 km NW of Lubuklinggau, Indonesia",earthquake,6.8,1.9,0.044,50,reviewed,us,us
+2018-12-15T03:37:07.490Z,-3.5353,101.5546,51.15,4.5,mb,,115,1.62,0.93,us,us2000itru,2019-02-16T22:29:09.040Z,"84 km WNW of Bengkulu, Indonesia",earthquake,9.2,3.6,0.121,20,reviewed,us,us
+2018-12-11T14:20:48.930Z,-4.6415,102.4835,58.2,4.9,mb,,80,0.547,0.66,us,us2000iuq3,2019-02-16T22:29:04.040Z,"96 km SSE of Bengkulu, Indonesia",earthquake,7.7,3.2,0.088,41,reviewed,us,us
+2018-12-08T17:45:52.040Z,-3.5268,101.5194,42.13,5.2,mb,,64,1.655,1.05,us,us1000i53x,2019-02-16T19:52:32.040Z,"88 km WNW of Bengkulu, Indonesia",earthquake,2.8,5.4,0.055,109,reviewed,us,us
+2018-12-08T04:02:12.140Z,-4.0764,101.58,44.88,4.8,mb,,144,1.4,0.84,us,us1000i4xp,2019-02-16T19:52:31.040Z,"82 km WSW of Bengkulu, Indonesia",earthquake,8.7,7.4,0.116,24,reviewed,us,us
+2018-12-07T14:04:59.490Z,-3.3255,101.8314,37.08,4.5,mb,,180,1.521,0.35,us,us1000i45i,2019-02-16T19:52:29.040Z,"71 km NW of Bengkulu, Indonesia",earthquake,15.3,6.6,0.124,19,reviewed,us,us
+2018-12-01T19:19:51.760Z,-2.8814,101.0403,48.53,4.4,mb,,181,2.411,0.32,us,us1000i3ks,2019-02-09T19:02:23.040Z,"99 km SSW of Sungai Penuh, Indonesia",earthquake,8.5,7.7,0.1,29,reviewed,us,us
+2018-11-17T10:00:42.330Z,-3.2833,101.1865,35,4.2,mb,,196,2.064,0.42,us,us1000hvug,2019-01-30T18:36:22.040Z,"132 km WNW of Bengkulu, Indonesia",earthquake,15.3,2,0.159,12,reviewed,us,us
+2018-11-03T15:58:32.860Z,-3.7587,101.8213,45.56,5.2,mww,,27,2.996,1.37,us,us2000i6f4,2022-08-08T09:46:59.400Z,"49 km W of Bengkulu, Indonesia",earthquake,7,4.5,0.086,13,reviewed,us,us
+2018-10-12T10:07:49.710Z,-3.9086,101.1964,35,4.2,mb,,145,1.811,0.79,us,us1000hddn,2018-12-21T21:15:54.040Z,"119 km W of Bengkulu, Indonesia",earthquake,13.4,2,0.176,9,reviewed,us,us
+2018-10-04T18:27:40.250Z,-4.6372,101.8232,23.66,4.7,mb,,106,3.347,0.83,us,us1000h777,2018-12-14T20:32:41.040Z,"104 km SSW of Bengkulu, Indonesia",earthquake,4.6,4.7,0.088,39,reviewed,us,us
+2018-09-25T21:16:51.560Z,-4.8634,102.9795,63.84,4.8,mb,,163,0.5,0.64,us,us2000hjy5,2018-12-01T16:45:19.040Z,"97 km SSW of Pagar Alam, Indonesia",earthquake,6.6,6.1,0.068,66,reviewed,us,us
+2018-09-18T16:38:43.310Z,-4.8987,102.84,38.89,4.4,mb,,199,11.782,0.47,us,us2000hjt8,2018-11-27T15:52:04.040Z,"106 km SSW of Pagar Alam, Indonesia",earthquake,16.2,9.1,0.12,20,reviewed,us,us
+2018-09-17T15:40:18.580Z,-2.619,102.3618,147.45,4.2,mb,,129,3.21,0.59,us,us2000hjqu,2018-11-27T15:52:04.040Z,"93 km NW of Lubuklinggau, Indonesia",earthquake,6.4,9.3,0.147,13,reviewed,us,us
+2018-09-16T06:54:33.160Z,-4.9123,102.9571,50.13,5,mb,,65,2.647,0.79,us,us2000hfdd,2018-11-21T18:19:12.040Z,"103 km SSW of Pagar Alam, Indonesia",earthquake,7.3,2.4,0.06,89,reviewed,us,us
+2018-09-11T12:52:35.180Z,-4.5489,102.163,49.87,4.6,mb,,105,6.519,0.85,us,us2000hh69,2018-11-21T18:19:14.040Z,"83 km S of Bengkulu, Indonesia",earthquake,4.7,8.1,0.083,43,reviewed,us,us
+2018-09-06T19:28:32.550Z,-3.8976,102.4097,81.03,4.2,mb,,197,2.49,0.7,us,us2000hgl0,2018-11-14T17:40:15.040Z,"19 km SE of Bengkulu, Indonesia",earthquake,13.5,9.5,0.199,7,reviewed,us,us
+2018-09-02T11:30:58.290Z,-2.6387,102.1355,150.57,4.2,mb,,131,1.896,0.52,us,us2000hck1,2018-11-07T18:37:12.040Z,"101 km NNW of Curup, Indonesia",earthquake,11,10.1,0.146,13,reviewed,us,us
+2018-08-26T15:17:17.910Z,-3.2681,102.0273,99.08,4.5,mb,,132,1.426,0.79,us,us1000ghlm,2018-11-01T17:51:00.040Z,"59 km WNW of Curup, Indonesia",earthquake,8.7,7.2,0.083,42,reviewed,us,us
+2018-08-22T13:54:33.360Z,-4.6423,102.8041,52.13,4.4,mb,,172,6.45,0.62,us,us2000h61f,2018-11-01T17:51:04.040Z,"84 km SW of Pagar Alam, Indonesia",earthquake,14,6.7,0.143,14,reviewed,us,us
+2018-08-10T13:36:44.410Z,-3.2475,102.2771,117.01,4.9,mb,,71,2.442,1.1,us,us1000g6bj,2018-10-17T18:11:44.040Z,"36 km NW of Curup, Indonesia",earthquake,7.8,6.1,0.072,60,reviewed,us,us
+2018-08-03T12:40:24.340Z,-4.6178,102.9634,72.35,4.5,mb,,157,6.405,0.37,us,us1000g59w,2018-10-16T15:34:16.040Z,"72 km SSW of Pagar Alam, Indonesia",earthquake,11.2,6.8,0.121,20,reviewed,us,us
+2018-07-28T09:33:07.270Z,-4.5747,103.8107,214.95,4.4,mb,,121,0.878,0.61,us,us2000gg27,2018-10-09T16:43:32.040Z,"63 km SW of Baturaja, Indonesia",earthquake,11.8,8.4,0.12,20,reviewed,us,us
+2018-06-29T18:58:25.540Z,-4.4815,102.0186,43.3,4.4,mb,,153,3.101,0.56,us,us2000fxjq,2018-09-21T16:25:59.040Z,"80 km SSW of Bengkulu, Indonesia",earthquake,7.7,6.2,0.126,18,reviewed,us,us
+2018-06-05T02:03:17.450Z,-4.5778,101.837,39.85,4.4,mb,,106,1.136,0.41,us,us1000elbk,2018-08-29T16:33:53.040Z,"98 km SSW of Bengkulu, Indonesia",earthquake,8.3,9.9,0.17,10,reviewed,us,us
+2018-05-19T23:03:43.390Z,-4.2028,102.0625,60.79,4.5,mb,,132,0.904,0.39,us,us1000eajk,2018-08-15T19:46:58.040Z,"49 km SSW of Bengkulu, Indonesia",earthquake,8.8,7.4,0.121,20,reviewed,us,us
+2018-05-19T19:08:36.940Z,-4.26,102.4143,59.14,5,mb,,58,0.549,0.77,us,us1000e8nf,2018-08-15T19:46:58.040Z,"53 km SSE of Bengkulu, Indonesia",earthquake,6.5,5.2,0.058,94,reviewed,us,us
+2018-05-15T01:20:53.110Z,-3.8201,101.6129,46.13,4.3,mb,,135,1.443,0.75,us,us1000e7z9,2018-08-15T19:46:50.040Z,"72 km W of Bengkulu, Indonesia",earthquake,5.5,8.4,0.133,16,reviewed,us,us
+2018-04-27T10:54:58.190Z,-4.0025,102.7738,89.86,4.8,mb,,41,2.211,1.07,us,us1000dt9m,2018-07-25T21:37:22.040Z,"52 km W of Pagar Alam, Indonesia",earthquake,7.2,2.4,0.069,66,reviewed,us,us
+2018-04-21T11:36:33.330Z,-3.3659,101.5937,65.86,4.6,mb,,131,1.68,0.72,us,us1000dpu5,2018-07-17T02:05:34.040Z,"88 km WNW of Bengkulu, Indonesia",earthquake,10.2,8.3,0.113,23,reviewed,us,us
+2018-04-14T14:47:51.740Z,-4.8335,102.0937,53.16,4.7,mb,,133,3.23,1.31,us,us2000e08q,2022-08-08T02:09:24.967Z,"southern Sumatra, Indonesia",earthquake,9.6,7.4,0.08,47,reviewed,us,us
+2018-03-22T06:40:48.250Z,-3.9709,103.5954,154.3,4.5,mb,,67,0.746,0.58,us,us1000d7eh,2018-06-19T01:35:47.040Z,"21 km SSE of Lahat, Indonesia",earthquake,6.6,5.5,0.084,41,reviewed,us,us
+2018-03-22T00:08:03.290Z,-4.5415,102.8449,63.67,5.3,mb,,22,0.211,0.87,us,us1000d7br,2025-12-22T17:31:52.390Z,"72 km SW of Pagar Alam, Indonesia",earthquake,7,3.8,0.046,154,reviewed,us,us
+2018-03-18T13:54:07.020Z,-2.841,101.107,49.06,4.3,mb,,188,2.383,0.47,us,us1000d63h,2018-06-11T21:53:51.040Z,"92 km SSW of Sungai Penuh, Indonesia",earthquake,9.2,9.5,0.111,23,reviewed,us,us
+2018-03-13T09:43:26.380Z,-4.0163,102.0732,58.93,4.2,mb,,183,0.944,0.31,us,us1000d7fx,2018-06-11T21:53:42.040Z,"32 km SW of Bengkulu, Indonesia",earthquake,10.3,9.6,0.128,17,reviewed,us,us
+2018-02-25T03:27:09.530Z,-3.0791,101.8513,53.08,4.1,mb,,176,1.683,0.29,us,us2000dcwe,2018-05-22T02:00:26.040Z,"86 km WNW of Curup, Indonesia",earthquake,15.5,11.5,0.146,13,reviewed,us,us
+2018-02-15T20:41:53.640Z,-4.8786,102.9326,60.33,4.5,mb,,116,0.515,1.05,us,us2000d2v3,2018-05-15T06:29:08.040Z,"100 km SSW of Pagar Alam, Indonesia",earthquake,8.8,5.4,0.07,60,reviewed,us,us
+2018-02-12T19:15:40.290Z,-4.7262,101.0863,10,4.3,mb,,189,1.898,0.99,us,us2000d6f6,2018-05-15T06:29:03.040Z,"166 km SW of Bengkulu, Indonesia",earthquake,12.5,2,0.177,9,reviewed,us,us
+2018-02-05T01:31:42.920Z,-4.4019,102.314,71.33,4.2,mb,,199,2.808,0.48,us,us2000d2ps,2018-05-03T22:14:57.040Z,"66 km S of Bengkulu, Indonesia",earthquake,14.9,11.6,0.146,13,reviewed,us,us
+2018-01-24T00:40:15.170Z,-4.6491,102.5962,69.24,4.7,mb,,95,2.723,0.71,us,us2000cnhp,2018-04-20T07:05:13.040Z,"99 km SW of Pagar Alam, Indonesia",earthquake,8.4,7.7,0.076,52,reviewed,us,us
+2018-01-14T04:53:58.980Z,-3.5722,101.6537,49.22,4.6,mb,,176,3.112,0.78,us,us2000cjf6,2018-04-03T01:40:30.040Z,"72 km WNW of Bengkulu, Indonesia",earthquake,9.7,5.9,0.083,43,reviewed,us,us
+2018-01-13T07:11:27.200Z,-4.9212,102.9261,57.68,4.7,mb,,93,2.674,0.61,us,us2000cj8r,2018-04-03T01:40:29.040Z,"105 km SSW of Pagar Alam, Indonesia",earthquake,5.8,7.4,0.081,46,reviewed,us,us
+2018-01-01T07:26:01.980Z,-4.3179,102.1873,52.09,4.8,mb,,94,0.767,1.02,us,us1000byqq,2018-03-23T23:16:47.040Z,"57 km S of Bengkulu, Indonesia",earthquake,7,1.7,0.077,52,reviewed,us,us
+2017-12-29T19:14:30.630Z,-2.8144,101.0362,48.14,4.9,mww,,40,2.455,0.94,us,us1000bxtu,2022-05-03T19:02:02.360Z,"92 km SSW of Sungai Penuh, Indonesia",earthquake,7,4.6,0.089,12,reviewed,us,us
+2017-12-26T05:29:07.600Z,-4.3014,102.2395,53.4,4.3,mb,,105,0.716,0.91,us,us1000bw8x,2018-03-17T01:54:35.040Z,"55 km S of Bengkulu, Indonesia",earthquake,6.5,6.7,0.137,15,reviewed,us,us
+2017-12-22T17:41:15.110Z,-4.3445,101.9407,44.72,4.7,mb,,86,1.012,1.15,us,us1000bv31,2018-03-14T00:58:26.040Z,"70 km SSW of Bengkulu, Indonesia",earthquake,6.2,6.5,0.067,68,reviewed,us,us
+2017-12-05T20:46:30.760Z,-3.1108,102.1648,45.54,5.1,mb,,30,1.471,0.78,us,us1000bmij,2022-08-07T21:57:24.838Z,"56 km NW of Curup, Indonesia",earthquake,6.6,5.6,0.048,142,reviewed,us,us
+2017-11-26T05:18:33.470Z,-3.7297,101.3591,29.4,4.2,mb,,191,1.711,0.79,us,us1000bkzj,2018-02-20T09:06:02.040Z,"100 km W of Bengkulu, Indonesia",earthquake,12.2,8.8,0.141,14,reviewed,us,us
+2017-11-21T18:51:34.080Z,-3.6709,101.5643,39.82,4.5,mb,,196,1.547,0.54,us,us1000bjd7,2018-02-14T02:01:09.040Z,"79 km W of Bengkulu, Indonesia",earthquake,10.7,10.8,0.271,5,reviewed,us,us
+2017-11-15T22:47:38.930Z,-2.3324,101.7019,105.05,4.4,mb,,73,2.371,0.83,us,us2000bp9z,2018-02-06T02:45:36.040Z,"46 km SE of Sungai Penuh, Indonesia",earthquake,7.6,7.2,0.097,31,reviewed,us,us
+2017-10-19T17:07:24.780Z,-4.6961,101.8219,42.19,4.4,mb,,194,1.178,0.77,us,us1000axj0,2018-01-11T02:22:08.040Z,"110 km SSW of Bengkulu, Indonesia",earthquake,9.3,7.6,0.139,15,reviewed,us,us
+2017-09-24T20:10:08.010Z,-3.3743,102.0946,80.93,5,mb,,59,2.642,1.34,us,us2000au0l,2017-12-22T21:56:20.040Z,"48 km WNW of Curup, Indonesia",earthquake,7.7,4.8,0.053,111,reviewed,us,us
+2017-09-24T10:26:37.510Z,-3.5379,101.4422,76.33,4.5,mb,,181,6.169,0.52,us,us2000awka,2017-12-22T21:56:20.040Z,"95 km WNW of Bengkulu, Indonesia",earthquake,15.3,6.9,0.144,14,reviewed,us,us
+2017-08-20T01:06:21.310Z,-4.1154,103.6789,38.94,4.6,mb,,73,0.761,0.91,us,us2000a9u0,2022-08-07T15:13:21.800Z,"24 km SW of Tanjungagung, Indonesia",earthquake,5.2,6.7,0.097,32,reviewed,us,us
+2017-08-13T05:05:01.080Z,-3.8027,101.3993,35,4.3,mb,,201,1.648,0.38,us,us2000a92a,2017-11-14T01:42:05.040Z,"96 km W of Bengkulu, Indonesia",earthquake,6.2,2,0.16,11,reviewed,us,us
+2017-08-13T03:08:10.560Z,-3.7682,101.6228,31,6.4,mww,,26,1.453,0.9,us,us2000a7q2,2022-08-07T14:38:00.682Z,"71 km W of Bengkulu, Indonesia",earthquake,5.8,1.7,0.057,30,reviewed,us,us
+2017-08-09T09:10:32.020Z,-4.8056,103.1618,57.53,4.3,mb,,186,0.487,0.51,us,us2000a82z,2017-10-25T00:38:04.040Z,"86 km S of Pagar Alam, Indonesia",earthquake,9.5,8.1,0.122,19,reviewed,us,us
+2017-07-31T14:00:27.450Z,-2.6718,102.2422,158.65,5.1,mb,,76,1.822,0.75,us,us2000a2vm,2025-12-22T17:33:47.080Z,"93 km NNW of Curup, Indonesia",earthquake,5.5,4.9,0.058,95,reviewed,us,us
+2017-07-27T19:24:47.430Z,-4.3959,101.9417,50.48,5.1,mb,,78,1.011,0.9,us,us2000a1vu,2022-08-07T13:06:41.670Z,"75 km SSW of Bengkulu, Indonesia",earthquake,6.6,5,0.052,123,reviewed,us,us
+2017-07-19T15:36:09.290Z,-4.2667,102.2033,47.95,4.2,mb,,189,0.756,0.48,us,us2000a0ry,2017-10-11T01:03:57.040Z,"52 km S of Bengkulu, Indonesia",earthquake,5.9,8.9,0.159,11,reviewed,us,us
+2017-07-16T17:01:39.440Z,-2.8351,101.9677,104.23,4.2,mb,,114,1.807,0.83,us,us20009yyr,2017-10-11T01:03:49.040Z,"93 km NW of Curup, Indonesia",earthquake,8.4,7.1,0.101,27,reviewed,us,us
+2017-07-05T14:38:58.470Z,-4.338,102.9257,62.58,4.6,mb,,180,0.037,0.71,us,us1000992b,2017-10-03T00:47:50.040Z,"49 km SW of Pagar Alam, Indonesia",earthquake,8.4,4.3,0.129,18,reviewed,us,us
+2017-06-26T15:52:33.730Z,-4.0625,101.9279,40.89,4.2,mb,,184,1.066,0.67,us,us100096ew,2017-09-27T02:03:14.040Z,"47 km SW of Bengkulu, Indonesia",earthquake,10,11.1,0.167,12,reviewed,us,us
+2017-06-22T01:29:12.730Z,-4.5698,102.6039,52.51,4.3,mb,,81,0.407,0.79,us,us1000955k,2017-08-23T16:35:42.040Z,"93 km SSE of Bengkulu, Indonesia",earthquake,10.2,3.1,0.168,10,reviewed,us,us
+2017-06-20T18:21:41.470Z,-4.1281,102.1165,64.6,5.2,mb,,24,0.868,0.81,us,us20009nrs,2017-08-23T16:35:45.040Z,"39 km SSW of Bengkulu, Indonesia",earthquake,6.9,4.7,0.043,179,reviewed,us,us
+2017-06-17T21:27:12.170Z,-3.2652,101.1271,49.01,4.3,mb,,190,2.124,0.83,us,us20009p34,2017-08-18T23:13:32.040Z,"136 km SSW of Sungai Penuh, Indonesia",earthquake,6.9,9.2,0.132,16,reviewed,us,us
+2017-06-13T22:27:05.390Z,-4.6262,102.2317,53.27,4.4,mb,,126,0.768,0.6,us,us20009m8r,2017-08-18T23:13:26.040Z,"91 km S of Bengkulu, Indonesia",earthquake,6.4,7.1,0.098,30,reviewed,us,us
+2017-06-12T20:34:26.130Z,-4.5937,102.5848,52.62,4.3,mb,,187,0.436,0.85,us,us20009n25,2017-08-18T23:13:25.040Z,"94 km SSE of Bengkulu, Indonesia",earthquake,10,7.2,0.16,11,reviewed,us,us
+2017-05-11T21:01:30.050Z,-4.5289,101.2583,36.84,4.8,mb,,102,1.7,0.54,us,us10008rp6,2017-08-01T23:02:30.040Z,"137 km SW of Bengkulu, Indonesia",earthquake,8.6,8.1,0.071,61,reviewed,us,us
+2017-05-05T21:33:41.610Z,-4.4073,102.2957,62.1,4.6,mb,,83,0.659,0.8,us,us10008pxb,2017-07-29T03:16:24.040Z,"67 km S of Bengkulu, Indonesia",earthquake,8,7.3,0.066,68,reviewed,us,us
+2017-04-24T03:43:09.500Z,-4.7509,102.8293,57.17,4.4,mb,,178,0.407,0.72,us,us10008n8c,2017-07-21T02:32:03.040Z,"92 km SSW of Pagar Alam, Indonesia",earthquake,11.5,8.5,0.134,16,reviewed,us,us
+2017-04-02T13:55:14.680Z,-3.0394,101.5421,57.16,5.3,mb,,26,1.926,0.95,us,us10008dy5,2025-12-22T17:36:46.553Z,"110 km S of Sungai Penuh, Indonesia",earthquake,7,4.5,0.045,163,reviewed,us,us
+2017-03-31T03:49:15.990Z,-4.4069,102.1101,44.58,4.8,mb,,99,0.844,0.76,us,us10008dfl,2017-06-16T23:08:04.040Z,"69 km SSW of Bengkulu, Indonesia",earthquake,6.7,6.1,0.077,52,reviewed,us,us
+2017-03-30T08:51:08.850Z,-4.3584,102.3654,57.83,5,mb,,91,0.588,0.63,us,us10008d92,2017-06-16T23:08:03.040Z,"62 km S of Bengkulu, Indonesia",earthquake,7,6,0.082,47,reviewed,us,us
+2017-03-12T01:26:28.310Z,-4.6695,102.5798,53.84,4.6,mb,,96,0.484,0.66,us,us100088gf,2017-06-07T00:33:36.040Z,"102 km SSE of Bengkulu, Indonesia",earthquake,7.1,3.7,0.079,48,reviewed,us,us
+2017-02-26T15:22:00.020Z,-4.2072,102.0171,42.72,5.4,mb,,55,0.948,1.25,us,us20008miw,2017-05-24T02:48:08.040Z,"52 km SSW of Bengkulu, Indonesia",earthquake,7.1,4.6,0.051,132,reviewed,us,us
+2017-02-23T04:38:28.620Z,-3.838,102.9159,81.24,4.2,mb,,137,0.52,0.47,us,us100086qy,2017-05-17T01:19:36.040Z,"42 km WNW of Pagar Alam, Indonesia",earthquake,11.3,10.4,0.147,13,reviewed,us,us
+2017-02-12T00:20:39.980Z,-4.8441,102.9054,63.91,4.6,mb,,93,0.483,0.61,us,us20008j92,2017-05-13T01:03:17.040Z,"98 km SSW of Pagar Alam, Indonesia",earthquake,4,6.2,0.086,40,reviewed,us,us
+2017-02-03T18:07:37.680Z,-2.8106,102.2034,164.67,4.3,mb,,102,1.713,0.64,us,us20008k8s,2017-04-27T01:38:43.040Z,"81 km NNW of Curup, Indonesia",earthquake,5.8,7.7,0.101,28,reviewed,us,us
+2017-01-27T22:23:56.090Z,-2.9353,102.6955,225.65,4.1,mb,,140,1.439,0.62,us,us20008iw8,2017-04-19T18:31:02.040Z,"43 km NNW of Lubuklinggau, Indonesia",earthquake,9.3,5.5,0.175,9,reviewed,us,us
+2017-01-06T06:15:55.770Z,-2.8283,101.4996,91.8,4.8,mb,,110,2.104,0.86,us,us10007rki,2017-03-27T23:53:24.040Z,"southern Sumatra, Indonesia",earthquake,7.8,7.5,0.08,48,reviewed,us,us
+2016-12-29T08:16:44.850Z,-4.6133,101.7366,31.98,4.3,mb,,112,1.241,0.62,us,us10007tnz,2017-03-23T22:52:08.040Z,"107 km SSW of Bengkulu, Indonesia",earthquake,5.2,6.8,0.147,13,reviewed,us,us
+2016-12-29T01:22:26.280Z,-4.7053,101.697,31.82,4.3,mb,,207,1.3,0.35,us,us10007tnc,2017-03-23T22:52:08.040Z,"118 km SSW of Bengkulu, Indonesia",earthquake,10.8,5.2,0.217,6,reviewed,us,us
+2016-11-30T10:17:03.830Z,-4.4819,101.9229,47.46,4.4,mb,,100,1.036,0.73,us,us20007yyw,2017-02-23T00:11:54.040Z,"84 km SSW of Bengkulu, Indonesia",earthquake,5.9,8,0.11,24,reviewed,us,us
+2016-10-13T18:10:12.230Z,-4.3387,102.1977,49.18,4.2,mb,,107,0.756,0.56,us,us20007fdf,2017-01-07T00:20:52.040Z,"southern Sumatra, Indonesia",earthquake,7.8,9,0.147,13,reviewed,us,us
+2016-10-13T17:07:28.910Z,-4.2241,101.9471,44.36,4.2,mb,,194,1.014,0.36,us,us20007fde,2017-01-07T00:20:52.040Z,"58 km SW of Bengkulu, Indonesia",earthquake,10,10.4,0.176,9,reviewed,us,us
+2016-10-11T03:29:44.110Z,-3.6104,101.4004,70.75,4.2,mb,,202,1.721,0.41,us,us20007f3q,2017-01-07T00:20:49.040Z,"98 km WNW of Bengkulu, Indonesia",earthquake,9.8,12.5,0.2,7,reviewed,us,us
+2016-09-17T20:22:49.600Z,-4.61,101.8498,38.71,4.6,mb,,181,1.13,0.74,us,us10006qh5,2016-12-12T23:01:28.040Z,"100 km SSW of Bengkulu, Indonesia",earthquake,8.2,8.7,0.09,37,reviewed,us,us
+2016-09-17T02:30:56.820Z,-4.4346,102.7537,59.05,5.5,mb,,39,0.214,0.8,us,us10006qbk,2025-12-22T17:36:30.933Z,"71 km SW of Pagar Alam, Indonesia",earthquake,8.1,4.1,0.049,145,reviewed,us,us
+2016-09-12T15:10:10.730Z,-4.9064,101.7667,18.3,5.3,mb,,30,1.303,1.1,us,us10006p2j,2022-05-03T17:59:08.997Z,"134 km SSW of Bengkulu, Indonesia",earthquake,7.3,3.1,0.05,133,reviewed,us,us
+2016-09-08T19:36:05.220Z,-4.7794,101.9371,35,4.6,mb,,164,1.097,1.08,us,us10006n4p,2016-12-03T02:54:49.040Z,"114 km SSW of Bengkulu, Indonesia",earthquake,7.7,1.9,0.075,53,reviewed,us,us
+2016-09-07T12:30:40.490Z,-2.2989,101.8877,160.46,4.2,mb,,157,2.308,0.48,us,us10006pev,2016-12-03T02:54:47.040Z,"southern Sumatra, Indonesia",earthquake,7.2,10.7,0.187,8,reviewed,us,us
+2016-08-21T15:28:46.240Z,-3.8052,101.8236,60.16,4.4,mb,,102,1.256,0.84,us,us20006tws,2016-11-19T04:58:34.040Z,"49 km W of Bengkulu, Indonesia",earthquake,8,8.5,0.13,17,reviewed,us,us
+2016-08-18T09:31:03.800Z,-4.1322,102.2713,51.19,4.7,mb,,183,0.719,0.81,us,us10006gcq,2016-11-15T02:21:53.040Z,"36 km S of Bengkulu, Indonesia",earthquake,12.5,10.6,0.137,16,reviewed,us,us
+2016-08-16T01:49:42.950Z,-2.6174,101.5206,89.28,4.3,mb,,135,2.247,0.68,us,us10006f4y,2016-11-15T02:21:50.040Z,"63 km SSE of Sungai Penuh, Indonesia",earthquake,9.3,7.3,0.154,12,reviewed,us,us
+2016-07-28T03:40:12.870Z,-2.965,103.0345,187.76,4.3,mb,,118,1.388,0.82,us,us100069i1,2016-09-24T22:47:22.040Z,"41 km NNE of Lubuklinggau, Indonesia",earthquake,13,8.1,0.138,15,reviewed,us,us
+2016-07-11T20:28:42.450Z,-4.5071,102.3012,70.19,5.2,mb,,42,0.668,1.03,us,us100062pp,2016-09-08T01:50:28.040Z,"78 km S of Bengkulu, Indonesia",earthquake,7.7,4.5,0.052,121,reviewed,us,us
+2016-07-04T09:34:10.070Z,-2.4053,101.1934,67.72,4.6,mb,,190,2.62,0.93,us,us100062jw,2016-09-02T21:36:36.040Z,"44 km SSW of Sungai Penuh, Indonesia",earthquake,10,8.1,0.126,19,reviewed,us,us
+2016-06-21T07:19:54.290Z,-4.6489,101.9911,42.39,4.5,mb,,125,1.003,0.72,us,us200066jq,2016-08-27T02:15:32.040Z,"98 km SSW of Bengkulu, Indonesia",earthquake,8.8,7.4,0.156,12,reviewed,us,us
+2016-06-18T21:15:51.540Z,-3.3293,101.2686,39.77,5.4,mww,,35,1.97,0.81,us,us200065ap,2022-05-03T17:50:35.096Z,"122 km WNW of Bengkulu, Indonesia",earthquake,6.5,4.8,,,reviewed,us,us
+2016-06-06T13:06:23.150Z,-3.6193,103.1055,147.51,4.2,mb,,120,0.751,0.55,us,us200063ke,2016-08-18T00:36:32.040Z,"45 km SE of Lubuklinggau, Indonesia",earthquake,6.9,6.2,0.146,13,reviewed,us,us
+2016-06-03T07:47:24.470Z,-4.8326,103.0649,71.56,4.6,mb,,150,2.517,0.84,us,us20006329,2016-08-18T00:36:28.040Z,"91 km SSW of Pagar Alam, Indonesia",earthquake,9.2,8,0.122,20,reviewed,us,us
+2016-05-30T10:16:13.860Z,-3.363,102.5742,54.34,4.4,mb,,180,2.17,1.18,us,us200061qc,2016-08-10T22:30:27.040Z,"13 km NNE of Curup, Indonesia",earthquake,10.3,5,0.179,9,reviewed,us,us
+2016-05-20T04:57:24.430Z,-3.3384,101.0693,59.6,4.1,mb,,197,2.138,0.87,us,us20005y48,2016-08-03T22:33:38.040Z,"142 km WNW of Bengkulu, Indonesia",earthquake,9.3,10.5,0.174,9,reviewed,us,us
+2016-04-17T13:39:27.040Z,-4.908,103.0353,58.04,4.4,mb,,181,0.549,0.46,us,us20005j80,2016-06-27T23:01:59.040Z,"100 km SSW of Pagar Alam, Indonesia",earthquake,9.7,6.8,0.093,33,reviewed,us,us
+2016-04-11T23:12:09.610Z,-3.1546,101.1065,45.34,4.2,mb,,176,2.2,0.38,us,us20005jtd,2016-06-21T01:14:08.040Z,"125 km SSW of Sungai Penuh, Indonesia",earthquake,15,6.3,0.137,15,reviewed,us,us
+2016-04-10T03:07:27.580Z,-4.3782,102.0652,41.47,4.3,mb,,143,0.888,1.12,us,us20005grn,2022-08-02T17:33:47.820Z,"67 km SSW of Bengkulu, Indonesia",earthquake,6.6,7.7,0.125,18,reviewed,us,us
+2016-04-10T02:14:34.590Z,-4.1489,102.211,41,5.7,mww,,15,0.771,1.15,us,us20005gqv,2022-08-02T17:32:53.518Z,"39 km S of Bengkulu, Indonesia",earthquake,6.1,1.8,,,reviewed,us,us
+2016-03-29T06:24:48.170Z,-2.8072,102.3188,159.87,5.1,mb,,32,1.668,1.17,us,us20005d3z,2025-12-22T17:14:01.592Z,"76 km NNW of Curup, Indonesia",earthquake,6.7,2.8,0.052,119,reviewed,us,us
+2016-03-13T02:17:03.300Z,-2.6305,102.4381,175.3,4.1,mb,,74,1.794,0.8,us,us20005af2,2016-05-21T00:05:28.040Z,"87 km NNW of Lubuklinggau, Indonesia",earthquake,8.5,7.3,0.166,10,reviewed,us,us
+2016-03-11T12:12:14.350Z,-4.906,102.5093,35,4.2,mb,,200,0.701,1.17,us,us200059zk,2016-05-21T00:05:25.040Z,"125 km SSE of Bengkulu, Indonesia",earthquake,12.7,2,0.158,11,reviewed,us,us
+2016-03-07T00:52:09.610Z,-3.5864,101.4207,38.68,4.6,mb,,82,1.713,0.87,us,us10004wj5,2016-05-16T18:01:46.040Z,"96 km WNW of Bengkulu, Indonesia",earthquake,4.9,8.4,0.109,25,reviewed,us,us
+2016-02-20T23:21:47.050Z,-4.2396,102.2127,47.62,4.4,mb,,77,2.814,0.83,us,us10004s41,2016-05-03T23:44:14.040Z,"48 km S of Bengkulu, Indonesia",earthquake,7.9,3.7,0.091,35,reviewed,us,us
+2016-02-17T19:26:55.410Z,-3.5091,101.4852,53.65,4.7,mb,,76,3.265,0.76,us,us10004qkp,2016-04-26T23:28:26.040Z,"92 km WNW of Bengkulu, Indonesia",earthquake,7.5,6.5,0.091,37,reviewed,us,us
+2016-01-25T04:00:14.290Z,-3.9792,102.2789,57.99,4.4,mb,,198,0.774,0.89,us,us20004vjg,2016-04-08T23:06:13.040Z,"19 km S of Bengkulu, Indonesia",earthquake,13.3,12.5,0.203,7,reviewed,us,us
+2016-01-24T20:03:53.960Z,-3.6686,101.6191,69.38,4.4,mb,,189,1.5,1.11,us,us20004vgt,2016-04-08T23:06:13.040Z,"73 km WNW of Bengkulu, Indonesia",earthquake,4.7,9.4,0.135,16,reviewed,us,us
+2016-01-09T22:46:59.470Z,-3.1892,102.9214,197.34,4.2,mb,,98,1.164,0.8,us,us10004d7b,2016-03-30T02:27:51.040Z,"13 km NNE of Lubuklinggau, Indonesia",earthquake,7.8,5.8,0.091,34,reviewed,us,us
