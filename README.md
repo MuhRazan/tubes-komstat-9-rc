@@ -1,6 +1,5 @@
-# Jejak Gempa Bengkulu: Analisis Data Seismik 2016-2025
+# Jejak Gempa Bengkulu: Visualisasi Data Seismik 2016-2025 dengan R
 
-**Laporan Tugas Besar Kelompok 9**  
 *Studi Sebaran, Kedalaman, dan Frekuensi Gempa Bumi di Provinsi Bengkulu*  
 Komputasi Statistik — Kelas RC · Semester Ganjil 2026/2027
 
