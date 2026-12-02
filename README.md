@@ -39,9 +39,11 @@ Hasil penyaringan: **332 gempa** (85,3%) masuk wilayah studi, 57 kejadian (14,7%
 
 | Lokasi | Isi |
 |---|---|
+| `Poster/Poster_9_RC.pdf` | Poster A2 |
+| `Laporan/Laporan_9_RC.docx` | Laporan tugas besar |
 | `Kode/codeR_9_RC.Rmd` | Kode R dan narasi analisis lengkap |
-| `PPT/PPT_9_RC.pptx` | Presentasi 10 slide |
 | `Video/Video_9_RC.mp4` | Video dokumentasi proses pengerjaan, 75 detik |
+| `PPT/PPT_9_RC.pptx` | Presentasi 10 slide |
 
 Data bersih 332 baris dan gambar hasil analisis dihasilkan ulang saat `codeR_9_RC.Rmd` di-knit, jadi tidak disimpan di repo.
 
